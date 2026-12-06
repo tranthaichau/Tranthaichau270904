@@ -7,7 +7,7 @@ const GRADUATION_DATA = {
 
   // Địa chỉ Ứng dụng Web của Google Apps Script (để trống nếu chưa triển khai).
   // Khi để trống, trang vẫn hiển thị đầy đủ nội dung từ tệp này.
-  appsScriptUrl: "https://script.google.com/macros/s/AKfycbxbo5D5fLgf2re4yZUT60jKXI94ihZvYy2nz4a85KySpRhWM_MUwJj83Jc7y8tAWw7v/exec",
+  appsScriptUrl: "",
 
   // Thông tin cá nhân
   profile: {
