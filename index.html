@@ -1,0 +1,1931 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>TRẦN THÁI CHÂU - THƯ MỜI DỰ LỄ TỐT NGHIỆP VÀ LỜI CHÚC</title>
+  <meta name="description" content="Trân trọng kính mời quý vị đến chung vui trong Lễ Tốt nghiệp của Tân Cử nhân Luật Kinh tế Trần Thái Châu tại Trường Đại học Công nghiệp Thành phố Hồ Chí Minh." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="TRẦN THÁI CHÂU - THƯ MỜI DỰ LỄ TỐT NGHIỆP VÀ LỜI CHÚC" />
+  <meta property="og:description" content="Hành trình bốn năm thanh xuân rực rỡ (2022 - 2026) tại Khoa Luật và Khoa học chính trị." />
+  <meta property="og:image" content="media/images/avatar-tot-nghiep.jpg" />
+  <meta name="theme-color" content="#0F172A" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+/* ============================================================
+   Hệ thống kiểu chữ và màu sắc lễ nghi
+   Tiêu đề: Cormorant Garamond. Nội dung: Plus Jakarta Sans.
+   Navy #0F172A, đỏ đô #7F1D1D, vàng ánh kim #D4AF37, kem #FAF8F5
+   ============================================================ */
+:root {
+  --navy: #0F172A;
+  --navy-2: #1E293B;
+  --crimson: #7F1D1D;
+  --gold: #D4AF37;
+  --gold-soft: #F3E6B3;
+  --cream: #FAF8F5;
+  --ink: #1F2937;
+  --muted: #6B7280;
+  --white: #FFFFFF;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+  --serif: "Cormorant Garamond", "Times New Roman", serif;
+  --sans: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; font-size: 100%; }
+html.large-text { font-size: 150%; }
+body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--cream); line-height: 1.65; -webkit-text-size-adjust: 100%; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; }
+.hidden { display: none !important; }
+.container { width: min(1180px, 100% - 2rem); margin: 0 auto; }
+.muted { color: var(--muted); }
+.text-center { text-align: center; }
+.eyebrow, .section-kicker { display: block; font-size: clamp(0.72rem, 0.6rem + 0.4vw, 0.85rem); letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+
+/* Nút bấm */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; padding: 0.7rem 1.3rem; border-radius: 999px; border: 1px solid transparent; cursor: pointer; text-decoration: none; font-weight: 600; font-size: 0.95rem; text-align: center; transition: transform 0.15s ease, background 0.2s ease; min-height: 44px; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.btn-lg { padding: 0.9rem 1.6rem; font-size: 1rem; }
+.btn-sm { padding: 0.45rem 0.9rem; font-size: 0.85rem; min-height: 36px; }
+.btn-block { width: 100%; }
+.btn-gold { background: var(--gold); color: var(--navy); }
+.btn-gold:hover { background: #E2C158; }
+.btn-navy { background: var(--navy); color: var(--white); }
+.btn-navy:hover { background: var(--navy-2); }
+.btn-crimson { background: var(--crimson); color: var(--white); }
+.btn-outline-light { background: transparent; color: var(--white); border-color: rgba(255,255,255,0.7); }
+.btn-outline-navy { background: transparent; color: var(--navy); border-color: var(--navy); }
+.btn-outline-navy:hover { background: var(--navy); color: var(--white); }
+.btn-text { background: transparent; color: var(--muted); }
+.chip-btn { background: var(--white); border: 1px solid var(--gold); color: var(--navy); border-radius: 999px; padding: 0.35rem 0.8rem; font-size: 0.82rem; cursor: pointer; }
+.chip-btn.active, .chip-btn:hover { background: var(--gold); }
+
+/* Thanh điều hướng: tự ẩn khi cuộn xuống, hiện khi vuốt lên */
+.site-header { position: sticky; top: 0; z-index: 900; background: var(--navy); color: var(--white); box-shadow: 0 2px 14px rgba(0,0,0,0.25); transition: transform 0.3s ease; }
+.site-header.header-hidden { transform: translateY(-100%); }
+.header-container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.6rem 0; flex-wrap: wrap; }
+.brand-logo { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
+.brand-avatar { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold); }
+.brand-text { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; }
+.main-nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+.main-nav a { text-decoration: none; font-size: 0.92rem; opacity: 0.9; padding: 0.3rem 0; border-bottom: 2px solid transparent; }
+.main-nav a:hover { border-bottom-color: var(--gold); opacity: 1; }
+.header-tools { display: flex; gap: 0.5rem; align-items: center; }
+.tool-btn, .mobile-menu-btn { background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,0.45); border-radius: 999px; padding: 0.4rem 0.9rem; font-size: 0.85rem; cursor: pointer; min-height: 36px; }
+.tool-btn[aria-pressed="true"] { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+.mobile-menu-btn { display: none; }
+.mobile-nav-drawer { display: flex; flex-direction: column; background: var(--navy-2); padding: 0.5rem 1rem; }
+.mobile-nav-drawer a { color: var(--white); text-decoration: none; padding: 0.7rem 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+
+.live-ticker-bar { background: var(--crimson); color: var(--white); }
+.live-ticker-inner { display: flex; gap: 0.8rem; align-items: center; padding: 0.5rem 0; flex-wrap: wrap; }
+.live-badge { background: var(--gold); color: var(--navy); padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.78rem; font-weight: 700; }
+.live-ticker-text { margin: 0; font-size: 0.92rem; }
+.sync-status { position: fixed; top: 70px; right: 14px; z-index: 950; background: var(--navy); color: var(--white); padding: 0.4rem 0.8rem; border-radius: 999px; font-size: 0.8rem; box-shadow: var(--shadow); }
+.load-error { padding: 24px; background: #FEF2F2; color: var(--crimson); border-radius: var(--radius); }
+
+/* Màn hình chào mừng */
+.welcome-gate { position: fixed; inset: 0; z-index: 2000; background: rgba(15,23,42,0.92); display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.welcome-box { background: var(--cream); border: 3px double var(--gold); border-radius: var(--radius); padding: 2rem 1.5rem; max-width: 420px; width: 100%; text-align: center; display: grid; gap: 0.9rem; }
+.welcome-box h2 { font-family: var(--serif); margin: 0; font-size: 1.9rem; color: var(--navy); }
+
+/* Mở đầu */
+.hero-section { background: radial-gradient(circle at 80% 20%, #1E3A5F 0%, var(--navy) 55%); color: var(--white); padding: clamp(2.5rem, 6vw, 5rem) 0; }
+.hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.hero-title { font-family: var(--serif); font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 700; margin: 0.3rem 0; line-height: 1.05; color: #F8E9B0; }
+.hero-degree { font-size: clamp(1rem, 2vw, 1.2rem); margin: 0.3rem 0; font-weight: 600; }
+.hero-institution { opacity: 0.85; margin: 0 0 1.4rem; }
+.hero-quote { margin: 1.4rem 0; padding: 0.8rem 1.2rem; border-left: 3px solid var(--gold); background: rgba(255,255,255,0.05); border-radius: 0 var(--radius) var(--radius) 0; }
+.hero-quote p { font-family: var(--serif); font-style: italic; font-size: clamp(1.1rem, 2.4vw, 1.4rem); margin: 0; }
+.hero-quote footer { font-size: 0.85rem; opacity: 0.75; margin-top: 0.4rem; }
+.countdown-wrapper { margin: 1.4rem 0; }
+.countdown-label { font-size: 0.9rem; opacity: 0.9; margin: 0 0 0.6rem; }
+.countdown-boxes { display: grid; grid-template-columns: repeat(4, minmax(64px, 1fr)); gap: 0.6rem; max-width: 420px; }
+.countdown-item { background: rgba(255,255,255,0.08); border: 1px solid rgba(212,175,55,0.5); border-radius: 12px; text-align: center; padding: 0.6rem 0.3rem; }
+.countdown-item span { display: block; font-family: var(--serif); font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 700; color: var(--gold); font-variant-numeric: tabular-nums; min-width: 2ch; }
+.countdown-item small { font-size: 0.75rem; opacity: 0.85; }
+.closing-block { border: 2px solid var(--gold); border-radius: var(--radius); padding: 1.2rem; margin: 1.4rem 0; background: rgba(0,0,0,0.15); }
+.closing-title { font-family: var(--serif); font-size: 1.5rem; font-weight: 700; color: var(--gold); margin: 0 0 0.5rem; }
+.closing-quote { font-style: italic; margin: 0; }
+.closing-source { font-size: 0.82rem; opacity: 0.8; margin: 0.4rem 0 0; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.hero-portrait-card { justify-self: center; width: min(100%, 380px); }
+.portrait-frame { aspect-ratio: 3 / 4; border-radius: 18px; overflow: hidden; border: 3px solid var(--gold); box-shadow: 0 18px 40px rgba(0,0,0,0.4), inset 0 0 0 6px rgba(212,175,55,0.2); background: var(--navy-2); }
+.portrait-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+.portrait-caption { display: flex; justify-content: space-between; font-size: 0.82rem; margin-top: 0.6rem; opacity: 0.85; gap: 0.5rem; }
+
+/* Các phần chung */
+.section { padding: clamp(3rem, 7vw, 5.5rem) 0; scroll-margin-top: 80px; }
+.section-header { text-align: center; max-width: 760px; margin: 0 auto 2.2rem; }
+.section-title { font-family: var(--serif); font-size: clamp(2rem, 4.6vw, 3rem); color: var(--navy); margin: 0.3rem 0 0.6rem; line-height: 1.15; }
+.section-desc { color: var(--muted); margin: 0; }
+.section-center-action { text-align: center; margin-top: 1.8rem; }
+.card-heading { font-family: var(--serif); font-size: 1.6rem; color: var(--navy); margin: 0 0 1rem; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin: 0 auto 1.5rem; }
+.filter-chip { background: var(--white); border: 1px solid #D1D5DB; border-radius: 999px; padding: 0.45rem 0.95rem; font-size: 0.88rem; cursor: pointer; min-height: 38px; }
+.filter-chip.active { background: var(--navy); color: var(--white); border-color: var(--navy); }
+.filter-row { display: none; }
+@media (min-width: 641px) { .filter-row { display: none; } }
+.filter-select { padding: 0.55rem 0.8rem; border-radius: 10px; border: 1px solid #D1D5DB; background: var(--white); min-height: 44px; color: var(--ink); }
+.filter-select-full { width: 100%; max-width: 420px; margin: 0 auto 1.5rem; display: block; }
+.timeline-filter { display: grid; gap: 0.6rem; }
+
+/* Thư mời */
+.guest-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-bottom: 1.4rem; }
+.guest-tab { background: var(--white); border: 1px solid var(--gold); color: var(--navy); border-radius: 999px; padding: 0.55rem 1.1rem; cursor: pointer; font-weight: 600; min-height: 44px; }
+.guest-tab.active { background: var(--navy); color: var(--gold-soft); }
+.invitation-card { max-width: 920px; margin: 0 auto; background: var(--white); border-radius: 20px; box-shadow: var(--shadow); }
+.invitation-border { margin: 12px; padding: clamp(1.4rem, 4vw, 2.6rem); border: 1px solid var(--gold); outline: 1px solid rgba(212,175,55,0.35); outline-offset: 6px; border-radius: 14px; position: relative; }
+.invitation-top-ornament { text-align: center; font-size: 0.8rem; letter-spacing: 0.25em; color: var(--crimson); font-weight: 700; text-transform: uppercase; }
+.invitation-salutation { font-family: var(--serif); font-size: clamp(1.5rem, 3vw, 2rem); color: var(--navy); margin: 0.8rem 0 0.8rem; text-align: center; }
+.invitation-body p { margin: 0 0 0.9rem; text-align: justify; font-size: 1.02rem; }
+.invitation-details-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem; margin: 1.4rem 0; }
+.detail-box { background: var(--cream); border: 1px solid #EFE7CF; border-radius: var(--radius); padding: 1rem; display: grid; gap: 0.25rem; align-content: start; }
+.detail-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--crimson); font-weight: 700; }
+.detail-value { color: var(--navy); font-size: 1.02rem; }
+.detail-sub { font-size: 0.92rem; color: var(--muted); }
+.inline-copy-group { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.4rem; }
+.coordinator-box { background: #FFF8E1; border: 1px solid var(--gold); border-radius: var(--radius); padding: 1rem; display: grid; gap: 0.3rem; margin-bottom: 1rem; }
+.transit-accordion { border: 1px solid #E5E7EB; border-radius: var(--radius); margin: 0.8rem 0; background: var(--white); }
+.transit-accordion summary { padding: 0.9rem 1rem; cursor: pointer; font-weight: 600; color: var(--navy); min-height: 44px; }
+.transit-content { padding: 0 1rem 1rem; display: grid; gap: 0.7rem; }
+.transit-content p { margin: 0; }
+.zoomable-map { cursor: zoom-in; border-radius: 10px; border: 1px solid #E5E7EB; width: 100%; touch-action: pinch-zoom; }
+.invitation-footer-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; margin-top: 1.4rem; }
+.mobile-pwa-hint { font-size: 0.85rem; color: var(--muted); text-align: center; margin-top: 1.2rem; }
+
+/* Thành tựu */
+.achievements-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.1rem; }
+.achievement-card { background: var(--white); border: 1px solid #EFE7CF; border-radius: var(--radius); padding: 1.1rem 1.2rem; box-shadow: 0 4px 16px rgba(15,23,42,0.06); position: relative; overflow: hidden; }
+.achievement-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: linear-gradient(var(--gold), var(--crimson)); }
+.achievement-no { font-family: var(--serif); font-size: 1.8rem; color: var(--gold); font-weight: 700; line-height: 1; }
+.achievement-time { font-size: 0.8rem; color: var(--crimson); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin: 0.3rem 0; }
+.achievement-title { font-weight: 600; color: var(--navy); margin: 0 0 0.4rem; }
+.achievement-org { font-size: 0.86rem; color: var(--muted); margin: 0; }
+.achievement-badge { display: inline-block; font-size: 0.72rem; background: var(--navy); color: var(--gold-soft); padding: 0.15rem 0.5rem; border-radius: 999px; margin-top: 0.5rem; }
+.achievement-card.compact { display: none; }
+
+/* Nghiên cứu */
+.research-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.4rem; }
+.research-card { background: var(--navy); color: var(--white); border-radius: 18px; padding: 1.6rem; border: 1px solid rgba(212,175,55,0.5); }
+.research-tag { font-size: 0.78rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; }
+.research-title { font-family: var(--serif); font-size: 1.35rem; line-height: 1.35; margin: 0.6rem 0; }
+.research-venue { font-size: 0.88rem; opacity: 0.85; margin: 0 0 0.6rem; }
+.research-summary { font-size: 0.95rem; opacity: 0.92; margin: 0; }
+
+/* Dòng thời gian */
+.timeline-container { position: relative; max-width: 920px; margin: 0 auto; padding-left: 28px; }
+.timeline-container::before { content: ""; position: absolute; left: 9px; top: 0; bottom: 0; width: 2px; background: linear-gradient(var(--gold), var(--crimson)); }
+.chapter { margin-bottom: 2.2rem; position: relative; }
+.chapter-head { display: flex; align-items: baseline; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 0.8rem; }
+.chapter-head::before { content: ""; position: absolute; left: -24px; top: 0.5rem; width: 14px; height: 14px; border-radius: 50%; background: var(--gold); border: 3px solid var(--cream); }
+.chapter-title { font-family: var(--serif); font-size: 1.7rem; color: var(--navy); margin: 0; }
+.chapter-range { color: var(--crimson); font-weight: 700; font-size: 0.9rem; }
+.milestone { background: var(--white); border-radius: var(--radius); padding: 1.2rem; box-shadow: 0 6px 18px rgba(15,23,42,0.07); margin-bottom: 1rem; }
+.milestone-topic { font-size: 0.76rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.12em; font-weight: 700; }
+.milestone-title { font-family: var(--serif); font-size: 1.4rem; color: var(--navy); margin: 0.3rem 0; }
+.milestone-meta { font-size: 0.88rem; color: var(--muted); margin: 0 0 0.6rem; }
+.milestone-story { margin: 0 0 0.8rem; }
+.milestone-media { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.5rem; }
+.milestone-media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; cursor: zoom-in; }
+.milestone-media video, .milestone-media audio { grid-column: 1 / -1; width: 100%; border-radius: 10px; }
+.empty-year { background: var(--white); border: 1px dashed var(--gold); border-radius: var(--radius); padding: 1.1rem 1.2rem; color: var(--muted); font-style: italic; }
+
+/* Thư viện */
+.library-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.8rem; }
+.library-item { background: var(--white); border-radius: 12px; overflow: hidden; border: 1px solid #EFE7CF; cursor: pointer; text-align: left; padding: 0; }
+.library-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.library-item-label { display: block; padding: 0.5rem 0.6rem; font-size: 0.82rem; color: var(--navy); }
+.library-item.audio-item { padding: 0.8rem; }
+.library-item audio, .library-item video { width: 100%; }
+.library-item video { border-radius: 10px; }
+
+/* Tri ân */
+.gratitude-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.3rem; }
+.gratitude-card { background: var(--white); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); border-top: 4px solid var(--gold); }
+.gratitude-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.gratitude-body { padding: 1.2rem 1.3rem 1.4rem; }
+.gratitude-title { font-family: var(--serif); font-size: 1.4rem; color: var(--navy); margin: 0 0 0.5rem; }
+.gratitude-message { margin: 0; color: var(--ink); }
+
+/* Form xác nhận */
+.rsvp-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; align-items: start; }
+.rsvp-form-card, .guestbook-wall-card { background: var(--white); border-radius: 18px; padding: clamp(1.2rem, 3vw, 2rem); box-shadow: var(--shadow); }
+.form-group { margin-bottom: 1rem; display: grid; gap: 0.35rem; }
+.form-group label { font-weight: 600; font-size: 0.92rem; color: var(--navy); }
+.required { color: var(--crimson); }
+.form-group input, .form-group select, .form-group textarea { width: 100%; padding: 0.7rem 0.85rem; border: 1px solid #D1D5DB; border-radius: 10px; background: var(--cream); min-height: 46px; font-size: 1rem; color: var(--ink); }
+.form-group textarea { min-height: 110px; resize: vertical; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus, .filter-select:focus { outline: 2px solid var(--gold); border-color: var(--gold); }
+.field-hint { font-size: 0.82rem; color: var(--muted); }
+.field-error { font-size: 0.82rem; color: var(--crimson); min-height: 1em; }
+.form-message { text-align: center; margin: 0.6rem 0 0; }
+.label-row { display: flex; justify-content: space-between; gap: 0.5rem; align-items: baseline; flex-wrap: wrap; }
+.char-counter { font-size: 0.78rem; color: var(--muted); }
+.wish-presets { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.rsvp-success-card { margin-top: 1.2rem; border-top: 2px dashed var(--gold); padding-top: 1.2rem; display: grid; gap: 0.7rem; }
+.success-badge { display: inline-block; justify-self: start; background: #DCFCE7; color: #166534; font-size: 0.8rem; font-weight: 700; padding: 0.3rem 0.7rem; border-radius: 999px; }
+.rsvp-success-card h4 { font-family: var(--serif); font-size: 1.5rem; color: var(--navy); margin: 0; }
+.generated-card-preview img { width: 100%; max-width: 360px; margin: 0 auto; border-radius: 14px; box-shadow: var(--shadow); }
+.ticket-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.guestbook-header { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+.count-pill { background: var(--navy); color: var(--gold-soft); padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+.guestbook-list { display: grid; gap: 0.9rem; max-height: 720px; overflow-y: auto; padding-right: 4px; }
+.wish-card { border: 1px solid #EFE7CF; border-radius: 14px; padding: 1rem 1.1rem; background: var(--cream); }
+.wish-author { font-weight: 700; color: var(--navy); }
+.wish-relation { display: inline-block; font-size: 0.74rem; background: var(--gold-soft); color: var(--crimson); padding: 0.12rem 0.55rem; border-radius: 999px; margin-left: 0.3rem; }
+.wish-text { margin: 0.5rem 0; font-size: 0.97rem; }
+.wish-reply { border-left: 3px solid var(--gold); padding: 0.4rem 0 0.4rem 0.8rem; font-size: 0.9rem; color: var(--ink); background: rgba(212,175,55,0.08); border-radius: 0 8px 8px 0; }
+.wish-reply strong { color: var(--crimson); display: block; font-size: 0.8rem; }
+.wish-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 0.4rem; gap: 0.5rem; flex-wrap: wrap; }
+.heart-btn { background: transparent; border: 1px solid #E5E7EB; border-radius: 999px; padding: 0.25rem 0.7rem; cursor: pointer; font-size: 0.85rem; min-height: 34px; }
+.empty-wall { text-align: center; padding: 2rem 1rem; color: var(--muted); border: 1px dashed var(--gold); border-radius: 14px; }
+
+/* Chân trang */
+.site-footer { background: var(--navy); color: rgba(255,255,255,0.88); padding-top: 3rem; }
+.footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.8rem; padding-bottom: 2rem; }
+.footer-brand { display: flex; align-items: center; gap: 0.7rem; }
+.footer-avatar { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold); }
+.footer-brand h3 { font-family: var(--serif); color: var(--gold-soft); margin: 0; font-size: 1.5rem; }
+.footer-col h4 { font-family: var(--serif); color: var(--gold); font-size: 1.2rem; margin: 0 0 0.8rem; }
+.footer-bio, .footer-feedback-note { font-size: 0.92rem; opacity: 0.9; }
+.footer-links, .footer-contact-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; font-size: 0.92rem; }
+.footer-links a, .footer-contact-list a { color: var(--white); }
+.social-links { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.7rem; }
+.social-link { color: var(--navy); background: var(--gold); padding: 0.3rem 0.8rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600; text-decoration: none; }
+.feedback-form { display: grid; gap: 0.5rem; }
+.feedback-form textarea { width: 100%; border-radius: 10px; padding: 0.6rem; border: none; background: rgba(255,255,255,0.95); color: var(--ink); }
+.footer-bottom { background: rgba(0,0,0,0.25); padding: 1.4rem 0; }
+.footer-motto { font-family: var(--serif); font-style: italic; text-align: center; color: var(--gold-soft); margin: 0 auto 1rem; max-width: 880px; font-size: 1.05rem; }
+.footer-meta-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; font-size: 0.85rem; }
+.footer-stats, .footer-copyright { margin: 0; }
+.admin-secret-trigger { background: transparent; border: none; color: rgba(255,255,255,0.35); cursor: pointer; font-size: 1rem; padding: 0 4px; }
+
+/* Trình phát nhạc đĩa than */
+.vinyl-widget { position: fixed; right: 14px; bottom: 14px; z-index: 880; display: flex; align-items: flex-end; gap: 0.5rem; flex-direction: column; align-items: flex-end; }
+.vinyl-disc-btn { width: 58px; height: 58px; border-radius: 50%; border: none; padding: 0; background: transparent; cursor: pointer; }
+.vinyl-disc { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle, #334155 0 18%, #0F172A 19% 100%); border: 3px solid var(--gold); box-shadow: var(--shadow); }
+.vinyl-disc.spinning { animation: spin 4s linear infinite; }
+.vinyl-label { font-size: 0.5rem; color: var(--gold); font-weight: 700; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.vinyl-panel { background: var(--navy); color: var(--white); border-radius: 16px; padding: 0.9rem; width: min(280px, 80vw); display: grid; gap: 0.5rem; box-shadow: var(--shadow); }
+.vinyl-widget.collapsed .vinyl-panel { display: none; }
+.vinyl-title { color: var(--gold-soft); font-family: var(--serif); font-size: 1.1rem; }
+.vinyl-lyric { font-size: 0.8rem; opacity: 0.85; min-height: 2.4em; }
+.vinyl-row { display: flex; gap: 0.5rem; }
+.vinyl-action-btn { flex: 1; background: var(--gold); color: var(--navy); border: none; border-radius: 999px; padding: 0.5rem; font-weight: 600; cursor: pointer; min-height: 40px; }
+.vinyl-volume { display: grid; gap: 0.3rem; font-size: 0.8rem; }
+.vinyl-volume input { width: 100%; }
+.back-to-top-btn { position: fixed; left: 14px; bottom: 14px; z-index: 870; background: var(--navy); color: var(--white); border: 1px solid var(--gold); border-radius: 999px; padding: 0.5rem 0.9rem; cursor: pointer; font-size: 0.85rem; }
+.toast { position: fixed; left: 50%; bottom: 80px; transform: translateX(-50%); z-index: 1200; background: var(--navy); color: var(--white); padding: 0.7rem 1.1rem; border-radius: 999px; font-size: 0.9rem; box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: opacity 0.3s; max-width: 92vw; text-align: center; }
+.toast.show { opacity: 1; pointer-events: auto; }
+.toast button { margin-left: 0.5rem; background: var(--gold); border: none; border-radius: 999px; padding: 0.3rem 0.7rem; cursor: pointer; font-weight: 600; }
+
+/* Hộp thoại */
+.modal-overlay { position: fixed; inset: 0; background: rgba(15,23,42,0.7); display: flex; align-items: center; justify-content: center; z-index: 1000; padding: 1rem; }
+.modal-box { background: var(--cream); border-radius: 18px; width: min(680px, 100%); max-height: 90vh; overflow-y: auto; box-shadow: var(--shadow); border: 2px solid var(--gold); }
+.modal-box.modal-sm { width: min(420px, 100%); }
+.modal-box.modal-xl { width: min(980px, 100%); }
+.modal-header { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 1rem 1.2rem; background: var(--navy); color: var(--white); border-radius: 16px 16px 0 0; }
+.modal-header h3 { margin: 0; font-family: var(--serif); font-size: 1.4rem; }
+.modal-close-btn { background: transparent; color: var(--white); border: 1px solid rgba(255,255,255,0.5); width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 1.2rem; line-height: 1; }
+.modal-body { padding: 1.2rem; display: grid; gap: 1rem; }
+.modal-action-row { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; }
+.arrived-steps { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.6rem; }
+.lightbox-container { width: min(960px, 100%); display: grid; gap: 0.6rem; }
+.lightbox-top-bar { display: flex; justify-content: space-between; align-items: center; color: var(--white); gap: 0.5rem; }
+.lightbox-top-actions { display: flex; gap: 0.5rem; align-items: center; }
+.lightbox-stage { display: flex; align-items: center; justify-content: center; touch-action: pan-y; min-height: 50vh; }
+.lightbox-stage img { max-height: 78vh; max-width: 100%; border-radius: 10px; }
+.lightbox-caption { color: var(--white); text-align: center; margin: 0; font-size: 0.92rem; }
+.admin-body .admin-section { border: 1px solid #E5E7EB; border-radius: 12px; padding: 1rem; background: var(--white); display: grid; gap: 0.6rem; }
+.admin-body h4 { margin: 0; color: var(--navy); font-family: var(--serif); font-size: 1.25rem; }
+.admin-header-actions { display: flex; gap: 0.5rem; align-items: center; }
+.admin-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.6rem; }
+.stat-card { background: var(--navy); color: var(--white); border-radius: 12px; padding: 0.8rem; display: grid; gap: 0.2rem; }
+.stat-card strong { font-size: 1.6rem; color: var(--gold); font-variant-numeric: tabular-nums; }
+.stat-card span { font-size: 0.8rem; opacity: 0.9; }
+.admin-wish { border: 1px solid #E5E7EB; border-radius: 10px; padding: 0.8rem; display: grid; gap: 0.5rem; }
+.admin-wish-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.admin-form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.7rem; }
+
+/* Hiệu ứng xuất hiện */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.in-view { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } .vinyl-disc.spinning { animation: none; } html { scroll-behavior: auto; } }
+
+/* Tương thích điện thoại: bố cục xếp dọc, thanh chọn thả xuống */
+@media (max-width: 900px) {
+  .hero-grid, .rsvp-layout { grid-template-columns: 1fr; }
+  .hero-portrait-card { order: -1; width: min(70%, 300px); }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  .main-nav { display: none; }
+  .mobile-menu-btn { display: inline-block; }
+}
+@media (max-width: 640px) {
+  .container { width: min(100% - 1.2rem, 1180px); }
+  .invitation-details-grid { grid-template-columns: 1fr; }
+  .achievements-grid { grid-template-columns: 1fr; }
+  .gratitude-grid { grid-template-columns: 1fr; }
+  .countdown-boxes { gap: 0.4rem; }
+  #achFilterBar { display: none; }
+  .filter-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-bottom: 1rem; }
+  .filter-select-label { display: grid; gap: 0.3rem; font-size: 0.85rem; font-weight: 600; color: var(--navy); }
+  .filter-select { width: 100%; }
+  .timeline-container { padding-left: 22px; }
+  .timeline-container::before { left: 6px; }
+  .chapter-head::before { left: -20px; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-meta-row { flex-direction: column; text-align: center; }
+  .invitation-border { margin: 6px; outline: none; }
+  .guestbook-list { max-height: none; }
+  .btn-lg { width: 100%; }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { width: 100%; }
+  .ticket-actions .btn { width: 100%; }
+  .invitation-footer-actions .btn { width: 100%; }
+  .sync-status { top: auto; bottom: 70px; right: 10px; }
+}
+
+</style>
+</head>
+<body>
+
+  <!-- Màn hình chào mừng: bắt buộc chạm để trình duyệt cho phép phát nhạc -->
+  <div id="welcomeGate" class="welcome-gate hidden" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-box">
+      <p class="eyebrow">THƯ MỜI DỰ LỄ TỐT NGHIỆP</p>
+      <h2 id="welcomeTitle">Chào mừng quý khách đến với thiệp mời</h2>
+      <p class="muted">Thiệp mời có kèm nhạc nền. Nhấn nút bên dưới để mở thiệp và nghe bài hát “Sống như những đóa hoa”.</p>
+      <button type="button" id="welcomeOpenBtn" class="btn btn-gold btn-block">Mở thiệp mời kèm âm nhạc</button>
+      <button type="button" id="welcomeSkipBtn" class="btn btn-text btn-block">Xem thiệp mời không có nhạc</button>
+    </div>
+  </div>
+
+  <header class="site-header" id="topHeader">
+    <div class="container header-container">
+      <a href="#dau-trang" class="brand-logo" aria-label="Về đầu trang">
+        <img src="media/images/avatar-tot-nghiep.jpg" alt="" class="brand-avatar" />
+        <span class="brand-text">Trần Thái Châu</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <a href="#thu-moi">Thư mời</a>
+        <a href="#thanh-tuu">Thành tựu</a>
+        <a href="#nghien-cuu">Nghiên cứu</a>
+        <a href="#hanh-trinh">Hành trình</a>
+        <a href="#tri-an">Tri ân</a>
+        <a href="#luu-but">Lưu bút</a>
+      </nav>
+      <div class="header-tools">
+        <button type="button" id="openInviteQuickBtn" class="tool-btn">Mở Thư Mời</button>
+        <button type="button" id="toggleFontSizeBtn" class="tool-btn" aria-pressed="false">Cỡ chữ lớn</button>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobileNavDrawer">Danh mục</button>
+      </div>
+    </div>
+    <div id="mobileNavDrawer" class="mobile-nav-drawer hidden">
+      <a href="#thu-moi">Thư mời tham dự</a>
+      <a href="#thanh-tuu">Dấu ấn và Thành tựu</a>
+      <a href="#nghien-cuu">Công trình Nghiên cứu khoa học</a>
+      <a href="#hanh-trinh">Hành trình bốn năm</a>
+      <a href="#tri-an">Lời tri ân</a>
+      <a href="#luu-but">Bức tường Lưu bút</a>
+    </div>
+  </header>
+
+  <div id="liveTickerBar" class="live-ticker-bar hidden">
+    <div class="container live-ticker-inner">
+      <span class="live-badge">Bản tin trực tiếp</span>
+      <p id="liveTickerText" class="live-ticker-text"></p>
+    </div>
+  </div>
+
+  <div id="syncStatus" class="sync-status hidden" role="status">Đang đồng bộ dữ liệu mới nhất...</div>
+
+  <main id="dau-trang">
+        <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">LỄ TỐT NGHIỆP VÀ TRAO BẰNG CỬ NHÂN</p>
+          <h1 class="hero-title">Trần Thái Châu</h1>
+          <p class="hero-degree">Cử nhân Ngành Luật Kinh tế • Niên khóa 2022 - 2026</p>
+          <p class="hero-institution">Khoa Luật và Khoa học chính trị • Trường Đại học Công nghiệp Thành phố Hồ Chí Minh</p>
+
+          <blockquote class="hero-quote">
+            <p id="heroQuote"></p>
+            <footer id="heroQuoteSource"></footer>
+          </blockquote>
+
+          <div class="countdown-wrapper" id="countdownWrapper">
+            <p id="countdownLabel" class="countdown-label"></p>
+            <div id="countdownBoxes" class="countdown-boxes">
+              <div class="countdown-item"><span id="cdDays">00</span><small>Ngày</small></div>
+              <div class="countdown-item"><span id="cdHours">00</span><small>Giờ</small></div>
+              <div class="countdown-item"><span id="cdMinutes">00</span><small>Phút</small></div>
+              <div class="countdown-item"><span id="cdSeconds">00</span><small>Giây</small></div>
+            </div>
+            <button type="button" id="openSetupBtn" class="btn btn-outline-light btn-sm hidden">Mở bảng thiết lập</button>
+          </div>
+          <div id="closingBlock" class="closing-block hidden">
+            <p class="closing-title" id="closingTitle"></p>
+            <p class="closing-quote" id="closingQuote"></p>
+            <p class="closing-source" id="closingSource"></p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#thu-moi" class="btn btn-gold btn-lg">Mở Thư Mời Tốt Nghiệp</a>
+            <a href="#hanh-trinh" class="btn btn-outline-light btn-lg">Khám phá Hành trình Bốn năm</a>
+            <button type="button" id="arrivedAtSchoolBtn" class="btn btn-crimson btn-lg">Tôi đã đến trường</button>
+          </div>
+        </div>
+
+        <div class="hero-portrait-card">
+          <div class="portrait-frame">
+            <img id="heroPortraitImg" src="media/images/avatar-tot-nghiep.jpg" alt="Chân dung Tân Cử nhân Luật Kinh tế Trần Thái Châu" loading="eager" />
+          </div>
+          <div class="portrait-caption">
+            <span>Khánh Hòa • Thành phố Hồ Chí Minh</span>
+            <span>2022 - 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <section id="thu-moi" class="section invitation-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">TRÂN TRỌNG KÍNH MỜI</span>
+          <h2 class="section-title">Thư Mời Dự Lễ Tốt Nghiệp</h2>
+          <p class="section-desc">Sự hiện diện và những lời chúc tốt đẹp của quý vị là niềm vinh hạnh lớn lao trong cột mốc trưởng thành của em.</p>
+        </div>
+
+        <div class="guest-tabs" id="guestTabs" role="tablist" aria-label="Chọn đối tượng khách mời"></div>
+
+        <article class="invitation-card" id="invitationCard">
+          <div class="invitation-border">
+            <div class="invitation-top-ornament">Niên khóa 2022 - 2026</div>
+            <h3 id="invitationSalutation" class="invitation-salutation"></h3>
+            <div id="invitationBody" class="invitation-body"></div>
+
+            <div class="invitation-details-grid">
+              <div class="detail-box">
+                <span class="detail-label">Thời gian tổ chức</span>
+                <strong id="displayCeremonyDate" class="detail-value"></strong>
+                <span id="displayCeremonyTime" class="detail-sub"></span>
+              </div>
+              <div class="detail-box">
+                <span class="detail-label">Địa điểm diễn ra buổi lễ</span>
+                <strong id="displayVenueName" class="detail-value"></strong>
+                <span id="displayVenueAddress" class="detail-sub"></span>
+                <div class="inline-copy-group">
+                  <button type="button" id="copyAddressBtn" class="chip-btn">Sao chép địa chỉ</button>
+                  <button type="button" id="copyPhoneBtn" class="chip-btn">Sao chép số điện thoại</button>
+                </div>
+              </div>
+              <div class="detail-box">
+                <span class="detail-label">Gợi ý trang phục tham dự</span>
+                <strong id="displayDressCode" class="detail-value"></strong>
+              </div>
+              <div class="detail-box">
+                <span class="detail-label">Gửi xe và di chuyển</span>
+                <span id="displayParking" class="detail-sub"></span>
+              </div>
+            </div>
+
+            <div id="coordinatorBox" class="coordinator-box hidden">
+              <span class="detail-label">Người hỗ trợ đón tiếp tại sảnh</span>
+              <strong id="coordinatorName" class="detail-value"></strong>
+              <div class="inline-copy-group" id="coordinatorActions"></div>
+            </div>
+
+            <details class="transit-accordion">
+              <summary>Hướng dẫn lộ trình từ bến xe và sân bay đến trường</summary>
+              <div class="transit-content" id="transitContent"></div>
+            </details>
+
+            <details class="transit-accordion">
+              <summary>Sơ đồ hướng dẫn vị trí Hội trường E4</summary>
+              <div class="transit-content">
+                <img src="media/images/so-do-hoi-truong-e4.jpg" alt="Sơ đồ Hội trường E4 và khuôn viên trường" class="zoomable-map" id="invitationMap" />
+              </div>
+            </details>
+
+            <div class="invitation-footer-actions">
+              <a id="mapLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-navy">Chỉ đường trên Google Maps</a>
+              <button type="button" id="calendarBtn" class="btn btn-outline-navy">Lưu lịch nhắc vào điện thoại</button>
+              <button type="button" id="shareBtn" class="btn btn-outline-navy">Chia sẻ trang web này</button>
+            </div>
+            <p class="mobile-pwa-hint">Trên điện thoại, bạn có thể chọn “Thêm vào Màn hình chính” để lưu thiệp mời như một ứng dụng độc lập.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+        <section id="thanh-tuu" class="section achievements-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">NỖ LỰC VÀ CỐNG HIẾN</span>
+          <h2 class="section-title">Dấu Ấn Và Thành Tựu Bốn Năm</h2>
+          <p class="section-desc">Những cột mốc ghi nhận hành trình học tập, nghiên cứu khoa học, rèn luyện và phụng sự cộng đồng.</p>
+        </div>
+
+        <div class="filter-row">
+          <label class="filter-select-label">Năm học
+            <select id="achYearSelect" class="filter-select"></select>
+          </label>
+          <label class="filter-select-label">Lĩnh vực
+            <select id="achCategorySelect" class="filter-select"></select>
+          </label>
+        </div>
+        <div class="filter-bar" id="achFilterBar" role="group" aria-label="Lọc thành tựu"></div>
+
+        <div id="achievementsGrid" class="achievements-grid"></div>
+
+        <div class="section-center-action">
+          <button type="button" id="toggleAchBtn" class="btn btn-outline-navy"></button>
+        </div>
+      </div>
+    </section>
+
+        <section id="nghien-cuu" class="section research-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">TRI THỨC PHÁP LÝ</span>
+          <h2 class="section-title">Công Trình Nghiên Cứu Khoa Học</h2>
+          <p class="section-desc">Khóa luận tốt nghiệp và bài tham luận hội thảo khoa học trong lĩnh vực pháp luật kinh tế, thương mại và phát triển bền vững.</p>
+        </div>
+        <div id="researchGrid" class="research-grid"></div>
+      </div>
+    </section>
+
+        <section id="hanh-trinh" class="section timeline-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">2022 - 2026</span>
+          <h2 class="section-title">Hành Trình Bốn Năm Đại Học</h2>
+          <p class="section-desc">Từ những ngày đầu rời quê hương Khánh Hòa đến Thành phố Hồ Chí Minh cho đến khoảnh khắc khoác lên mình bộ lễ phục Cử nhân.</p>
+        </div>
+
+        <div class="timeline-filter" id="timelineFilter">
+          <div class="filter-bar" id="timelineYearChips" role="group" aria-label="Lọc theo năm học"></div>
+          <select id="timelineTopicSelect" class="filter-select filter-select-full" aria-label="Lọc theo chủ đề trải nghiệm"></select>
+        </div>
+
+        <div id="timelineContainer" class="timeline-container"></div>
+      </div>
+    </section>
+
+        <section id="thu-vien" class="section library-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">KHOẢNH KHẮC ĐÁNG NHỚ</span>
+          <h2 class="section-title">Thư Viện Kỷ Niệm</h2>
+          <p class="section-desc">Hình ảnh, phim và bản ghi âm được gom về một nơi. Các thẻ chưa có tư liệu sẽ tự ẩn.</p>
+        </div>
+        <div class="filter-bar" id="libraryTabs" role="tablist" aria-label="Loại tư liệu"></div>
+        <div id="libraryGrid" class="library-grid"></div>
+      </div>
+    </section>
+
+        <section id="tri-an" class="section gratitude-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">LÒNG BIẾT ƠN</span>
+          <h2 class="section-title">Những Điểm Tựa Của Thanh Xuân</h2>
+          <p class="section-desc">Mỗi bước trưởng thành của Trần Thái Châu đều mang dấu ấn yêu thương, dìu dắt và đồng hành của những người thân yêu.</p>
+        </div>
+        <div id="gratitudeGrid" class="gratitude-grid"></div>
+      </div>
+    </section>
+
+        <section id="xac-nhan-tham-du" class="section rsvp-guestbook-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">CHUNG VUI VÀ LƯU BÚT</span>
+          <h2 class="section-title">Xác Nhận Tham Dự Và Gửi Lời Chúc</h2>
+          <p class="section-desc">Quý vị vui lòng xác nhận khung giờ chụp ảnh kỷ niệm tại sảnh Hội trường E4 hoặc gửi lời chúc từ xa đến Tân Cử nhân.</p>
+        </div>
+
+        <div class="rsvp-layout">
+          <div class="rsvp-form-card" id="rsvpCard">
+            <h3 class="card-heading">Biểu Mẫu Xác Nhận Và Lời Chúc</h3>
+
+            <form id="rsvpForm" novalidate>
+              <div class="form-group">
+                <label for="guestName">Họ và tên của quý vị <span class="required">*</span></label>
+                <input type="text" id="guestName" name="hoTen" autocomplete="name" required />
+                <span class="field-error" id="guestNameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="guestPhone">Số điện thoại liên hệ <span class="required">*</span></label>
+                <input type="tel" id="guestPhone" name="soDienThoai" autocomplete="tel" required />
+                <span class="field-hint">Số điện thoại chỉ dùng để điều phối đón tiếp, tuyệt đối không hiển thị công khai.</span>
+                <span class="field-error" id="guestPhoneError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="guestRelation">Mối quan hệ với Tân Cử nhân <span class="required">*</span></label>
+                <select id="guestRelation" name="moiQuanHe"></select>
+              </div>
+
+              <div class="form-group">
+                <label for="guestAttendance">Hình thức tham dự <span class="required">*</span></label>
+                <select id="guestAttendance" name="hinhThuc">
+                  <option value="truc-tiep">Sẽ đến chung vui trực tiếp</option>
+                  <option value="tu-xa">Gửi lời chúc từ xa</option>
+                </select>
+              </div>
+
+              <div class="form-group" id="slotGroup">
+                <label for="guestSlot">Khung giờ hẹn chụp ảnh kỷ niệm <span class="required">*</span></label>
+                <select id="guestSlot" name="khungGio"></select>
+              </div>
+
+              <div class="form-group" id="countGroup">
+                <label for="guestCount">Số người tham dự cùng quý vị (tính cả quý vị)</label>
+                <input type="number" id="guestCount" name="soLuong" min="1" max="30" value="1" inputmode="numeric" />
+              </div>
+
+              <div class="form-group">
+                <label>Gợi ý lời chúc nhanh</label>
+                <div class="wish-presets" id="presetChips"></div>
+              </div>
+
+              <div class="form-group">
+                <div class="label-row">
+                  <label for="guestWish">Lời chúc gửi đến Tân Cử nhân Trần Thái Châu <span class="required">*</span></label>
+                  <span id="wishCounter" class="char-counter">0 / 500 ký tự</span>
+                </div>
+                <textarea id="guestWish" name="loiChuc" rows="4" maxlength="500" placeholder="Viết những lời chúc tốt đẹp hoặc kỷ niệm đáng nhớ của quý vị..." required></textarea>
+                <span class="field-error" id="guestWishError"></span>
+              </div>
+
+              <button type="submit" id="submitRsvpBtn" class="btn btn-gold btn-block btn-lg">Gửi xác nhận và lưu bút</button>
+              <p id="rsvpMessage" class="field-hint form-message" role="status"></p>
+            </form>
+
+            <div id="rsvpSuccess" class="rsvp-success-card hidden" role="status">
+              <div class="success-badge">Đã ghi nhận thành công</div>
+              <h4>Cảm ơn quý vị đã xác nhận tham dự</h4>
+              <p id="successSummary"></p>
+              <div class="generated-card-preview">
+                <img id="cardPreviewImg" alt="Thẻ lịch hẹn chụp ảnh" />
+              </div>
+              <p class="field-hint">Nếu trình duyệt trong Zalo hoặc Messenger chưa tải được ảnh, quý vị hãy chạm giữ vào tấm ảnh trên và chọn Lưu ảnh vào điện thoại.</p>
+              <div class="ticket-actions">
+                <a id="downloadCardBtn" href="#" download="lich-hen-chup-anh.png" class="btn btn-navy">Lưu lịch hẹn chụp ảnh vào điện thoại</a>
+                <button type="button" id="shareCardBtn" class="btn btn-outline-navy">Chia sẻ trang web này</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="luu-but" class="guestbook-wall-card">
+            <div class="guestbook-header">
+              <h3 class="card-heading">Bức Tường Lưu Bút</h3>
+              <span id="wishCountBadge" class="count-pill">0 lời chúc</span>
+            </div>
+            <div class="filter-bar compact-filter" id="wishFilterBar" role="group" aria-label="Lọc lời chúc"></div>
+            <div id="guestbookList" class="guestbook-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="media/images/avatar-tot-nghiep.jpg" alt="" class="footer-avatar" />
+          <h3>Trần Thái Châu</h3>
+        </div>
+        <p class="footer-bio">Tân Cử nhân Ngành Luật Kinh tế, Khoa Luật và Khoa học chính trị, Trường Đại học Công nghiệp Thành phố Hồ Chí Minh.</p>
+        <div class="social-links" id="footerSocial"></div>
+      </div>
+      <div class="footer-col">
+        <h4>Điều hướng nhanh</h4>
+        <ul class="footer-links">
+          <li><a href="#thu-moi">Thư mời Lễ Tốt nghiệp</a></li>
+          <li><a href="#thanh-tuu">Dấu ấn và Thành tựu</a></li>
+          <li><a href="#nghien-cuu">Công trình Nghiên cứu khoa học</a></li>
+          <li><a href="#hanh-trinh">Hành trình bốn năm đại học</a></li>
+          <li><a href="#xac-nhan-tham-du">Xác nhận tham dự và Lưu bút</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Liên hệ trực tiếp</h4>
+        <ul class="footer-contact-list">
+          <li><strong>Điện thoại:</strong> <a href="tel:0338913740">0338913740</a></li>
+          <li><strong>Thư điện tử:</strong> <a href="mailto:tranthaichau270904@gmail.com">tranthaichau270904@gmail.com</a></li>
+          <li><strong>Địa điểm lễ:</strong> Hội trường E4, Số 12 Nguyễn Văn Bảo, Phường Hạnh Thông, Thành phố Hồ Chí Minh</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Đóng góp ý kiến</h4>
+        <form id="feedbackForm" class="feedback-form">
+          <textarea id="feedbackInput" rows="3" maxlength="400" placeholder="Nhập nội dung góp ý của bạn tại đây..." required></textarea>
+          <button type="submit" id="feedbackSubmitBtn" class="btn btn-gold btn-sm btn-block">Gửi góp ý</button>
+          <p id="feedbackMessage" class="field-hint"></p>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <blockquote class="footer-motto" id="footerMotto"></blockquote>
+        <div class="footer-meta-row">
+          <p class="footer-stats">
+            <span>Đang trực tuyến: <strong id="onlineCount">1</strong></span>
+            <span>|</span>
+            <span>Tổng lượt ghé thăm: <strong id="visitCount">0</strong></span>
+          </p>
+          <p class="footer-copyright">
+            Thiết kế và lưu giữ kỷ niệm bởi Trần Thái Châu (2022 - 2026)
+            <button type="button" id="adminTrigger" class="admin-secret-trigger" title="Quản trị hệ thống" aria-label="Quản trị hệ thống">•</button>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Trình phát nhạc nền -->
+  <div id="vinylWidget" class="vinyl-widget collapsed">
+    <button type="button" id="vinylToggle" class="vinyl-disc-btn" aria-expanded="false" aria-label="Mở hoặc thu gọn trình phát nhạc nền">
+      <span class="vinyl-disc" id="vinylDisc"><span class="vinyl-label">Nhạc</span></span>
+    </button>
+    <div class="vinyl-panel" id="vinylPanel">
+      <strong class="vinyl-title">Sống như những đóa hoa</strong>
+      <span id="lyricLine" class="vinyl-lyric">Tạ Quang Thắng</span>
+      <div class="vinyl-row">
+        <button type="button" id="vinylPlayBtn" class="vinyl-action-btn">Phát nhạc</button>
+        <button type="button" id="vinylMuteBtn" class="vinyl-action-btn">Tắt tiếng</button>
+      </div>
+      <label class="vinyl-volume">Âm lượng
+        <input type="range" id="volumeSlider" min="0" max="100" value="35" />
+      </label>
+    </div>
+    <audio id="bgAudio" src="media/audio/song-nhu-nhung-doa-hoa.mp3" loop preload="none"></audio>
+  </div>
+
+  <button type="button" id="backToTopBtn" class="back-to-top-btn hidden" aria-label="Quay về đầu trang">Lên đầu</button>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Hộp thoại: Tôi đã đến trường -->
+  <div id="arrivedModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="arrivedTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="arrivedTitle">Chào mừng quý khách đã đến trường</h3>
+        <button type="button" class="modal-close-btn" data-close="arrivedModal" aria-label="Đóng">×</button>
+      </div>
+      <div class="modal-body">
+        <ol class="arrived-steps" id="arrivedSteps"></ol>
+        <img src="media/images/so-do-hoi-truong-e4.jpg" alt="Sơ đồ khuôn viên Trường Đại học Công nghiệp Thành phố Hồ Chí Minh" class="zoomable-map" id="arrivedMap" />
+        <div class="modal-action-row" id="arrivedContacts"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hộp thoại: Liên hệ điều phối -->
+  <div id="contactModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <div class="modal-box modal-sm">
+      <div class="modal-header">
+        <h3 id="contactTitle">Liên hệ Trần Thái Châu</h3>
+        <button type="button" class="modal-close-btn" data-close="contactModal" aria-label="Đóng">×</button>
+      </div>
+      <div class="modal-body text-center" id="contactBody"></div>
+    </div>
+  </div>
+
+  <!-- Trình xem ảnh phóng to: vuốt ngang để chuyển ảnh -->
+  <div id="lightboxModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Trình xem ảnh">
+    <div class="lightbox-container">
+      <div class="lightbox-top-bar">
+        <span id="lightboxCounter"></span>
+        <div class="lightbox-top-actions">
+          <a id="lightboxDownload" href="#" download class="btn btn-gold btn-sm">Tải ảnh về máy</a>
+          <button type="button" class="modal-close-btn" data-close="lightboxModal" aria-label="Đóng">×</button>
+        </div>
+      </div>
+      <div class="lightbox-stage" id="lightboxStage">
+        <img id="lightboxImg" src="" alt="Ảnh kỷ niệm" />
+      </div>
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Hộp thoại: Đăng nhập quản trị -->
+  <div id="adminLoginModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+    <div class="modal-box modal-sm">
+      <div class="modal-header">
+        <h3 id="adminLoginTitle">Xác thực quản trị</h3>
+        <button type="button" class="modal-close-btn" data-close="adminLoginModal" aria-label="Đóng">×</button>
+      </div>
+      <div class="modal-body">
+        <form id="adminLoginForm">
+          <div class="form-group">
+            <label for="adminPasswordInput">Mã quản trị bí mật</label>
+            <input type="password" id="adminPasswordInput" autocomplete="current-password" required />
+            <span class="field-error" id="adminLoginError"></span>
+          </div>
+          <button type="submit" class="btn btn-navy btn-block">Đăng nhập</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bảng quản trị -->
+  <div id="adminPanel" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="adminPanelTitle">
+    <div class="modal-box modal-xl">
+      <div class="modal-header">
+        <h3 id="adminPanelTitle">Bảng quản trị</h3>
+        <div class="admin-header-actions">
+          <button type="button" id="adminLogoutBtn" class="btn btn-outline-navy btn-sm">Đăng xuất</button>
+          <button type="button" class="modal-close-btn" data-close="adminPanel" aria-label="Đóng bảng quản trị">×</button>
+        </div>
+      </div>
+      <div class="modal-body admin-body" id="adminBody"></div>
+    </div>
+  </div>
+
+  <script>
+// ============================================================
+// TỆP CẤU HÌNH NỘI DUNG THIỆP MỜI
+// Chỉ cần sửa tệp này để thay đổi nội dung. Các đường dẫn ảnh,
+// phim và âm thanh là đường dẫn tương đối trong thư mục media.
+// ============================================================
+const GRADUATION_DATA = {
+
+  // Địa chỉ Ứng dụng Web của Google Apps Script (để trống nếu chưa triển khai).
+  // Khi để trống, trang vẫn hiển thị đầy đủ nội dung từ tệp này.
+  appsScriptUrl: "https://script.google.com/macros/s/AKfycbxbo5D5fLgf2re4yZUT60jKXI94ihZvYy2nz4a85KySpRhWM_MUwJj83Jc7y8tAWw7v/exec",
+
+  // Thông tin cá nhân
+  profile: {
+    fullName: "Trần Thái Châu",
+    degree: "Cử nhân Ngành Luật Kinh tế",
+    className: "Đại học Luật Kinh tế 18B",
+    faculty: "Khoa Luật và Khoa học chính trị",
+    university: "Trường Đại học Công nghiệp Thành phố Hồ Chí Minh",
+    hometown: "Khánh Hòa",
+    currentCity: "Thành phố Hồ Chí Minh",
+    period: "2022 - 2026",
+    phone: "0338913740",
+    zaloUrl: "https://zalo.me/0338913740",
+    messengerUrl: "",           // Dán đường dẫn Messenger cá nhân tại đây
+    facebookUrl: "",
+    portraitUrl: "media/images/avatar-tot-nghiep.jpg",
+    audioUrl: "media/audio/song-nhu-nhung-doa-hoa.mp3",
+    backgroundVolume: 35        // Âm lượng mặc định (phần trăm)
+  },
+
+  // Thông tin buổi lễ
+  // Để trống isoDate nếu chưa có lịch chính thức. Khi đó đồng hồ hiển thị thông báo đang cập nhật.
+  ceremony: {
+    isoDate: "",                // Ví dụ: "2026-11-15"
+    startTime: "08:00",
+    endTime: "11:30",
+    dateText: "Thời gian tổ chức Lễ Tốt nghiệp đang được cập nhật",
+    timeText: "Đón khách và chụp ảnh kỷ niệm từ 08 giờ 00 đến 11 giờ 30",
+    venueName: "Hội trường E4 (Tầng 4, Tòa nhà E)",
+    venueAddress: "Trường Đại học Công nghiệp Thành phố Hồ Chí Minh, Số 12 Nguyễn Văn Bảo, Phường Hạnh Thông, Thành phố Hồ Chí Minh",
+    mapUrl: "https://www.google.com/maps/dir/?api=1&destination=10.8221589,106.6868454",
+    dressCode: "Trang phục lịch sự, trang nhã. Ưu tiên tông màu trắng, kem, be, xanh navy đậm hoặc sắc màu trung tính hài hòa cùng lễ phục tốt nghiệp.",
+    parkingText: "Gửi xe máy tại Hầm xe Trung tâm, nằm giữa Cổng 1 và Cổng 2 (phí gửi xe 4.000 đồng). Số lượng xe thường rất đông, quý khách có thể gửi tại các điểm bên ngoài trường rồi đi bộ vào.",
+    mapImageUrl: "media/images/so-do-hoi-truong-e4.jpg",
+    coordinatorName: "",        // Tên người hỗ trợ đón tiếp tại sảnh (để trống nếu chưa có)
+    coordinatorPhone: "",       // Số điện thoại người hỗ trợ đón tiếp
+    liveTicker: "",             // Bảng tin trực tiếp ngày lễ, để trống để ẩn
+    autoApproveWishes: false,
+    postCeremonyMode: false,    // Bật sau ngày lễ để chuyển sang chế độ kỷ yếu
+    closingMessage: "MỘT HÀNH TRÌNH KHÉP LẠI, MỘT KHÁT VỌNG MỞ RA"
+  },
+
+  // Lời nhắn riêng theo nhóm khách mời
+  invitations: {
+    giadinh: {
+      tabLabel: "Gia đình và Người thân",
+      salutation: "Kính gửi Gia đình thân yêu,",
+      paragraphs: [
+        "Bốn năm học tập và rèn luyện tại giảng đường Trường Đại học Công nghiệp Thành phố Hồ Chí Minh đã khép lại với thật nhiều dấu ấn tự hào. Thành quả hôm nay của con luôn có tình yêu thương, sự hy sinh thầm lặng và điểm tựa vững chắc từ gia đình.",
+        "Con trân trọng kính mời gia đình sắp xếp thời gian đến chung vui, chứng kiến khoảnh khắc con chính thức nhận bằng Cử nhân Ngành Luật Kinh tế tại Hội trường E4."
+      ],
+      relation: "Gia đình và Người thân",
+      wishPreset: "Tự hào về hành trình bốn năm thanh xuân rực rỡ của con tại giảng đường đại học. Chúc Tân Cử nhân Luật Kinh tế Trần Thái Châu luôn vững vàng, bản lĩnh và gặt hái thật nhiều thành công trên chặng đường phía trước.",
+      replyPreset: "Con xin chân thành cảm ơn tình cảm yêu thương, sự đồng hành và những lời chúc tốt đẹp của cả nhà. Cột mốc trưởng thành hôm nay của con luôn có bóng dáng và sự nâng đỡ của gia đình thân yêu."
+    },
+    thayco: {
+      tabLabel: "Quý Thầy Cô",
+      salutation: "Kính gửi Quý Thầy Cô,",
+      paragraphs: [
+        "Trong suốt bốn năm học tập dưới mái trường Đại học Công nghiệp Thành phố Hồ Chí Minh, em luôn trân trọng từng bài giảng tâm huyết, sự tận tình dìu dắt và những định hướng quý báu từ Quý Thầy Cô Khoa Luật và Khoa học chính trị.",
+        "Em trân trọng kính mời Quý Thầy Cô đến tham dự và chia sẻ niềm vui cùng em trong buổi Lễ Tốt nghiệp và trao bằng Cử nhân Ngành Luật Kinh tế."
+      ],
+      relation: "Quý Thầy Cô",
+      wishPreset: "Chúc mừng Tân Cử nhân Luật Kinh tế Trần Thái Châu chính thức tốt nghiệp. Chúc em luôn giữ vững ngọn lửa đam mê nghiên cứu khoa học, sự chính trực của người làm luật và đóng góp nhiều giá trị tốt đẹp cho cộng đồng.",
+      replyPreset: "Em xin trân trọng cảm ơn Quý Thầy Cô đã luôn tận tâm dìu dắt, truyền đạt tri thức và gửi lời động viên quý báu đến em trong ngày lễ tốt nghiệp đầy ý nghĩa này."
+    },
+    banbe: {
+      tabLabel: "Bạn bè và Đồng đội",
+      salutation: "Thân gửi những người bạn và đồng đội thân mến,",
+      paragraphs: [
+        "Hành trình thanh xuân bốn năm tại Thành phố Hồ Chí Minh trở nên rực rỡ và ý nghĩa hơn bao giờ hết nhờ có sự đồng hành của các bạn trên giảng đường, trong những đêm chuẩn bị cuộc thi học thuật và những chuyến đi tình nguyện.",
+        "Mình trân trọng mời bạn đến chung vui, cùng nhau lưu giữ những khung hình kỷ niệm thật đẹp trong ngày Lễ Tốt nghiệp của mình."
+      ],
+      relation: "Bạn bè và Người quen",
+      wishPreset: "Chúc mừng cột mốc tốt nghiệp thật rực rỡ của Trần Thái Châu! Cảm ơn những kỷ niệm thanh xuân tuyệt vời đã cùng nhau trải qua, chúc bạn luôn tỏa sáng và thành công trên con đường sự nghiệp sắp tới.",
+      replyPreset: "Cảm ơn bạn thật nhiều vì đã dành tình cảm và lời chúc tuyệt vời cho Châu. Chúc chúng ta sẽ luôn giữ mãi nhiệt huyết thanh xuân và gặt hái thật nhiều thành công trên chặng đường phía trước nhé!"
+    }
+  },
+
+  // Bộ khung giờ chụp ảnh (có thể chỉnh sửa trong Bảng Quản trị)
+  slots: [
+    { id: "slot-1", label: "08 giờ 00 đến 08 giờ 30", location: "Sảnh Hội trường E4", full: false },
+    { id: "slot-2", label: "08 giờ 30 đến 09 giờ 00", location: "Sảnh Hội trường E4", full: false },
+    { id: "slot-3", label: "09 giờ 00 đến 09 giờ 30", location: "Sảnh Hội trường E4", full: false },
+    { id: "slot-4", label: "09 giờ 30 đến 10 giờ 00", location: "Sảnh Hội trường E4", full: false },
+    { id: "slot-5", label: "10 giờ 00 đến 10 giờ 30", location: "Sảnh Hội trường E4", full: false },
+    { id: "slot-6", label: "10 giờ 30 đến 11 giờ 00", location: "Sảnh Hội trường E4", full: false },
+    { id: "slot-7", label: "11 giờ 00 đến 11 giờ 30", location: "Sảnh Hội trường E4", full: false }
+  ],
+
+  // 17 dấu ấn và thành tựu, đánh số lại từ 1 đến 17
+  // pinned: true cho 6 thành tựu tiêu biểu hiển thị mặc định
+  achievements: [
+    { no: 1, time: "Tháng 07 năm 2023", title: "Giấy khen “Đạt thành tích xuất sắc trong Chiến dịch Mùa hè xanh năm 2023 tại Mặt trận xã Phước Hiệp”", org: "Chủ tịch UBND xã Phước Hiệp", category: "Tình nguyện", pinned: false },
+    { no: 2, time: "Tháng 07 năm 2023", title: "Giấy khen đạt thành tích Top 15 vòng Chung kết bảng cá nhân cuộc thi “Tầm nhìn xuyên thế kỷ”", org: "Thành Đoàn Thành phố Hồ Chí Minh", category: "Học thuật", pinned: true },
+    { no: 3, time: "Tháng 11 năm 2023", title: "Giấy chứng nhận “Thanh niên tiên tiến làm theo lời Bác năm học 2022 - 2023”", org: "Ban Chấp hành Đoàn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Đoàn Hội", pinned: false },
+    { no: 4, time: "Tháng 01 năm 2024", title: "Danh hiệu “Sinh viên tích cực năm học 2022 - 2023”", org: "Ban Chấp hành Đoàn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Danh hiệu", pinned: false },
+    { no: 5, time: "Tháng 03 năm 2024", title: "Thành viên Đội Quý quân Hội thi “Khởi nghiệp cùng hợp tác xã” năm 2024", org: "Trường Đại học Văn Lang", category: "Khởi nghiệp", pinned: false },
+    { no: 6, time: "Tháng 05 năm 2024", title: "Giấy khen “Đã có thành tích xuất sắc trong Tháng Thanh niên năm 2024”", org: "Ban Chấp hành Đoàn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Đoàn Hội", pinned: false },
+    { no: 7, time: "Tháng 11 năm 2024", title: "Giấy chứng nhận “Thanh niên tiên tiến làm theo lời Bác năm học 2023 - 2024”", org: "Ban Chấp hành Đoàn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Đoàn Hội", pinned: false },
+    { no: 8, time: "Tháng 01 năm 2025", title: "Danh hiệu “Sinh viên tích cực năm học 2023 - 2024”", org: "Ban Chấp hành Đoàn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Danh hiệu", pinned: false },
+    { no: 9, time: "Tháng 05 năm 2025", title: "Giấy khen có thành tích xuất sắc trong “Tháng Thanh niên” năm 2025", org: "Ban Chấp hành Đoàn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Đoàn Hội", pinned: false },
+    { no: 10, time: "Tháng 05 năm 2025", title: "Giải Nhì cuộc thi “Tìm hiểu về phương thức kinh doanh đa cấp” năm 2025", org: "Trường Đại học Công Thương Thành phố Hồ Chí Minh, phối hợp với Ủy ban Cạnh tranh Quốc gia và Vụ Pháp chế, Bộ Công Thương", category: "Học thuật", pinned: true },
+    { no: 11, time: "Tháng 05 năm 2025", title: "Quán quân cuộc thi “Ngược dòng thời gian” lần thứ XVI", org: "Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Học thuật", pinned: true },
+    { no: 12, time: "Tháng 06 năm 2025", title: "Đội trưởng Đội Á quân cuộc thi “Con đường Pháp luật - Legal Paths” lần thứ VII", org: "Trường Đại học Ngân hàng Thành phố Hồ Chí Minh", category: "Học thuật", pinned: true },
+    { no: 13, time: "Tháng 07 năm 2025", title: "Giấy khen của Hiệu trưởng vì “Đã đạt thành tích cao trong nghiên cứu khoa học và đổi mới sáng tạo”", org: "Hiệu trưởng Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Học thuật", pinned: true },
+    { no: 14, time: "Tháng 10 năm 2025", title: "Giấy khen “Đã có thành tích xuất sắc trong công tác Đoàn và phong trào thanh niên” năm học 2024 - 2025", org: "Hiệu trưởng Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Đoàn Hội", pinned: false },
+    { no: 15, time: "Tháng 11 năm 2025", title: "Giấy chứng nhận “Thanh niên tiên tiến làm theo lời Bác năm học 2024 - 2025”", org: "Ban Chấp hành Đoàn Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Đoàn Hội", pinned: false },
+    { no: 16, time: "Tháng 01 năm 2026", title: "Danh hiệu “Sinh viên 5 tốt” cấp Trường", org: "Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", category: "Danh hiệu", pinned: true },
+    { no: 17, time: "Tháng 07 năm 2026", title: "Thành viên Đội Law Lắng, đạt giải Khuyến khích cuộc thi “Olympic Pháp luật lần thứ IX”", org: "Khoa Luật, Trường Đại học Công nghệ Thành phố Hồ Chí Minh", category: "Học thuật", pinned: false }
+  ],
+
+  // Công trình nghiên cứu khoa học và khóa luận
+  researchWorks: [
+    {
+      tag: "Khóa luận tốt nghiệp • Năm 2026",
+      title: "GIẢI QUYẾT TRANH CHẤP KINH DOANH THƯƠNG MẠI BẰNG TRỌNG TÀI THƯƠNG MẠI THEO PHÁP LUẬT VIỆT NAM, THỰC TIỄN THỰC HIỆN TẠI CÁC TRUNG TÂM TRỌNG TÀI THƯƠNG MẠI Ở THÀNH PHỐ HỒ CHÍ MINH",
+      venue: "Khoa Luật và Khoa học chính trị, Trường Đại học Công nghiệp Thành phố Hồ Chí Minh",
+      summary: "Nghiên cứu khung pháp luật về giải quyết tranh chấp kinh doanh thương mại bằng trọng tài và đối chiếu với thực tiễn tại các trung tâm trọng tài thương mại ở Thành phố Hồ Chí Minh."
+    },
+    {
+      tag: "Tham luận hội thảo khoa học • Tháng 06 năm 2026",
+      title: "PHÁP LUẬT VỀ TRÁCH NHIỆM TÁI CHẾ CỦA NHÀ SẢN XUẤT TRONG NỀN KINH TẾ TUẦN HOÀN TẠI VIỆT NAM",
+      venue: "Hội thảo “Hoàn thiện pháp luật Việt Nam nhằm thực hiện các mục tiêu phát triển bền vững”, Khoa Luật, Trường Đại học Văn Lang",
+      summary: "Hệ thống hóa cơ sở lý luận về trách nhiệm tái chế của nhà sản xuất và kiến nghị hoàn thiện cơ chế nhằm thúc đẩy kinh tế tuần hoàn."
+    }
+  ],
+
+  // Hành trình bốn năm. Để trống images, video hoặc audio nếu chưa có tư liệu.
+  // Mỗi chặng có thể có nhiều cột mốc. Năm chưa có cột mốc sẽ hiển thị thông báo trang nhã.
+  timeline: [
+    { chapter: "Năm Nhất", range: "2022 - 2023", milestones: [] },
+    { chapter: "Năm Hai", range: "2023 - 2024", milestones: [] },
+    { chapter: "Năm Ba", range: "2024 - 2025", milestones: [] },
+    { chapter: "Năm Tư", range: "2025 - 2026", milestones: [] }
+    // Mẫu một cột mốc:
+    // { chapter: "Năm Nhất", range: "2022 - 2023", milestones: [
+    //   { topic: "Học tập và Nghiên cứu khoa học", title: "Tiêu đề", time: "Tháng 09 năm 2022",
+    //     place: "Trường Đại học Công nghiệp Thành phố Hồ Chí Minh", story: "Câu chuyện kỷ niệm.",
+    //     images: ["media/images/ten-anh.jpg"], video: "media/videos/ten-phim.mp4", audio: "media/audio/ten-ghi-am.mp3" } ] }
+  ],
+
+  // Lưu ý: Hai chủ đề "Dấu ấn và Giải thưởng" và "Hoạt động Đoàn Hội và Câu lạc bộ" đã được dùng trong bộ lọc
+  topics: ["Học tập và Nghiên cứu khoa học", "Hoạt động Đoàn Hội và Câu lạc bộ", "Bạn bè và Những chuyến đi", "Dấu ấn và Giải thưởng"],
+
+  // Khu vực tri ân những người đồng hành (ảnh để trống nếu chưa có, khi đó khung ảnh tự ẩn)
+  gratitudeGroups: [
+    { title: "Gia đình thân yêu", imageUrl: "", message: "Con xin cảm ơn Ba Mẹ và gia đình đã luôn là điểm tựa bình yên nhất, chắt chiu từng yêu thương và niềm tin để con vững bước trên con đường học vấn suốt bốn năm xa nhà." },
+    { title: "Quý Thầy Cô Khoa Luật và Khoa học chính trị", imageUrl: "", message: "Em xin gửi lời tri ân sâu sắc đến Quý Thầy Cô Trường Đại học Công nghiệp Thành phố Hồ Chí Minh đã tận tâm truyền đạt tri thức, rèn giũa tư duy pháp lý và đạo đức nghề nghiệp cho em." },
+    { title: "Tập thể lớp Đại học Luật Kinh tế 18B", imageUrl: "", message: "Cảm ơn những người bạn cùng lớp đã sát cánh bên nhau qua từng học phần, từng buổi thuyết trình và tạo nên những kỷ niệm giảng đường không thể nào quên." },
+    { title: "Câu lạc bộ Lý luận trẻ và Đoàn Hội", imageUrl: "", message: "Cảm ơn ngôi nhà chung Câu lạc bộ Lý luận trẻ và các đồng đội Đoàn Hội đã cho Châu một thanh xuân sôi nổi, bản lĩnh và đầy ắp tình đồng chí, đồng đội." }
+  ],
+
+  // Lời bài hát đồng bộ theo phần trăm thời lượng bài nhạc nền
+  syncedLyrics: [
+    { atPercent: 0, text: "Sống như những đóa hoa • Tạ Quang Thắng" },
+    { atPercent: 12, text: "Tôi từng mong đời trôi thật nhanh để cho lòng tôi chẳng vương sầu đau..." },
+    { atPercent: 25, text: "Ngỡ như trên đời thiếu những nụ cười, muộn phiền giăng lối khắp nơi..." },
+    { atPercent: 38, text: "Và tôi nhận ra những khó khăn này càng làm tôi thêm yêu cuộc đời..." },
+    { atPercent: 52, text: "Sống như những đóa hoa tỏa ngát hương thơm cho đời..." },
+    { atPercent: 68, text: "Sống với nỗi khát khao được hiến dâng cho cuộc đời hôm nay..." },
+    { atPercent: 84, text: "Dẫu có lúc yếu mềm, vẫn giữ trọn niềm tin thanh xuân rực rỡ..." }
+  ],
+
+  // Trích dẫn và lời chúc mẫu
+  quotes: {
+    heroQuote: "“Không có việc gì khó, chỉ sợ lòng không bền, đào núi và lấp biển, quyết chí ắt làm nên.”",
+    heroQuoteSource: "Chủ tịch Hồ Chí Minh, thơ gửi thanh niên xung phong, năm 1950",
+    endingQuote: "“Thanh niên là người chủ tương lai của nước nhà. Thật vậy, nước nhà thịnh hay suy, yếu hay mạnh, một phần lớn là do thanh niên.”",
+    endingQuoteSource: "Chủ tịch Hồ Chí Minh, Hồ Chí Minh Toàn tập, tập 5, NXB Chính trị quốc gia Sự thật, 2011",
+    cardFooter: "Hẹn gặp bạn tại cột mốc rực rỡ của thanh xuân",
+    footerMotto: "“Đời người chỉ sống có một lần. Phải sống sao cho khỏi xót xa ân hận vì những năm tháng đã sống hoài, sống phí...”"
+  },
+
+  // Đường dẫn chỉ đường từ bến xe và sân bay
+  transit: [
+    { label: "Từ Sân bay Quốc tế Tân Sơn Nhất", text: "Di chuyển theo hướng đường Bạch Đằng hoặc Hồng Hà qua Công viên Gia Định, rẽ vào đường Nguyễn Thái Sơn, đi thẳng đến ngã tư Nguyễn Văn Bảo và rẽ trái khoảng 200 mét tới cổng chính nhà trường (thời gian khoảng 10 đến 15 phút)." },
+    { label: "Từ Bến xe Miền Đông cũ hoặc khu vực Bình Thạnh", text: "Đi theo trục đường Phan Văn Trị hoặc Lê Quang Định nối dài sang Nguyễn Thái Sơn, rẽ vào đường Nguyễn Văn Bảo (thời gian khoảng 10 phút)." },
+    { label: "Từ Bến xe Miền Đông mới hoặc Thành phố Thủ Đức", text: "Đi tuyến xe buýt kết nối trực tiếp hoặc di chuyển theo trục Phạm Văn Đồng hướng về Gò Vấp, rẽ vào đường Lê Quang Định hoặc Nguyễn Thái Sơn để đến đường Nguyễn Văn Bảo." }
+  ],
+
+  // Các bước "Tôi đã đến trường"
+  arrivalSteps: [
+    "Bước một: Gửi xe tại Hầm xe Trung tâm giữa Cổng 1 và Cổng 2, hoặc tại điểm gửi xe bên ngoài đường Nguyễn Văn Bảo.",
+    "Bước hai: Đi thẳng vào sân trung tâm, hướng về Tòa nhà E nằm phía bên phải theo bảng chỉ dẫn khuôn viên.",
+    "Bước ba: Sử dụng thang máy hoặc cầu thang bộ lên Tầng 4 để vào sảnh Hội trường E4. Người đón tiếp sẵn sàng chờ quý khách tại sảnh."
+  ]
+};
+
+</script>
+
+<script>
+/* ============================================================
+   Thiệp mời Lễ Tốt nghiệp Trần Thái Châu: mã giao diện chính
+   Phụ thuộc: data.js (biến GRADUATION_DATA)
+   ============================================================ */
+(function () {
+  'use strict';
+
+  const D = GRADUATION_DATA;
+  const cfg = JSON.parse(JSON.stringify(D));           // Bản sao có thể được ghi đè từ máy chủ
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase().trim();
+  const params = new URLSearchParams(location.search);
+
+  const RELATIONS = [
+    'Gia đình và Người thân', 'Quý Thầy Cô', 'Bạn học Đại học Luật Kinh tế 18B',
+    'Đồng đội Câu lạc bộ Lý luận trẻ và Đoàn Hội', 'Bạn bè và Người quen'
+  ];
+  const GUEST_KEYS = ['giadinh', 'thayco', 'banbe'];
+  const state = {
+    guest: GUEST_KEYS.includes(params.get('khach')) ? params.get('khach') : 'giadinh',
+    wishes: [],
+    achYear: 'all', achCat: 'all', achShowAll: false,
+    tlYear: 'all', tlTopic: 'all',
+    libTab: 'all', wishFilter: 'all',
+    lightbox: { items: [], index: 0 },
+    admin: null
+  };
+
+  /* ---------- Tiện ích chung ---------- */
+  function toast(msg, actionLabel, onAction) {
+    const t = $('#toast');
+    t.innerHTML = '';
+    t.appendChild(document.createTextNode(msg));
+    if (actionLabel) {
+      const b = document.createElement('button');
+      b.type = 'button'; b.textContent = actionLabel;
+      b.addEventListener('click', () => { onAction && onAction(); t.classList.remove('show'); });
+      t.appendChild(b);
+    }
+    t.classList.add('show');
+    clearTimeout(toast._h);
+    toast._h = setTimeout(() => t.classList.remove('show'), actionLabel ? 8000 : 3200);
+  }
+  function openModal(id) { const m = document.getElementById(id); if (m) { m.classList.remove('hidden'); document.body.style.overflow = 'hidden'; } }
+  function closeModal(id) { const m = document.getElementById(id); if (m) { m.classList.add('hidden'); document.body.style.overflow = ''; } }
+  function fmtDateVi(iso) {
+    if (!iso) return cfg.ceremony.dateText;
+    const [y, m, d] = iso.split('-').map(Number);
+    const wd = ['Chủ nhật', 'Thứ hai', 'Thứ ba', 'Thứ tư', 'Thứ năm', 'Thứ sáu', 'Thứ bảy'][new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+    return `${wd}, ngày ${d} tháng ${m} năm ${y}`;
+  }
+  function ceremonyStart() {
+    const c = cfg.ceremony;
+    if (!c.isoDate) return null;
+    const dt = new Date(`${c.isoDate}T${c.startTime || '08:00'}:00+07:00`);
+    return isNaN(dt) ? null : dt;
+  }
+  async function copyText(text, okMsg) {
+    try { await navigator.clipboard.writeText(text); toast(okMsg); }
+    catch (e) {
+      const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta);
+      ta.select(); try { document.execCommand('copy'); toast(okMsg); } catch (err) { toast('Không sao chép được. Quý vị vui lòng chọn và sao chép thủ công.'); }
+      ta.remove();
+    }
+  }
+  async function shareSite(title) {
+    const data = { title: title || 'Thư mời Dự lễ Tốt nghiệp và Lời chúc', text: 'Trân trọng kính mời quý vị đến chung vui trong Lễ Tốt nghiệp của Trần Thái Châu.', url: location.href.split('#')[0] };
+    if (navigator.share) { try { await navigator.share(data); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+    copyText(data.url, 'Đã sao chép đường dẫn trang web. Quý vị có thể dán vào Zalo hoặc Messenger.');
+  }
+  function isInAppBrowser() { return /Zalo|FBAN|FBAV|Messenger/i.test(navigator.userAgent); }
+  function deviceLabel() {
+    const ua = navigator.userAgent;
+    if (/iPhone|iPad|iPod/i.test(ua)) return 'Điện thoại iPhone';
+    if (/Android/i.test(ua)) return 'Điện thoại Android';
+    return 'Máy tính xách tay';
+  }
+  function sanitizeText(s) { return String(s || '').replace(/[—–]/g, ', ').trim(); }
+
+  /* ---------- Máy chủ Google Apps Script ---------- */
+  async function apiGet(action, extra = {}) {
+    if (!cfg.appsScriptUrl) throw new Error('NO_URL');
+    const q = new URLSearchParams({ action, ...extra });
+    const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 12000);
+    try {
+      const res = await fetch(cfg.appsScriptUrl + '?' + q.toString(), { signal: ctrl.signal, cache: 'no-store' });
+      return await res.json();
+    } finally { clearTimeout(timer); }
+  }
+  async function apiPost(payload) {
+    if (!cfg.appsScriptUrl) throw new Error('NO_URL');
+    const res = await fetch(cfg.appsScriptUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) });
+    return await res.json();
+  }
+  async function loadPublicData() {
+    if (!cfg.appsScriptUrl) return;
+    const sync = $('#syncStatus'); sync.classList.remove('hidden');
+    try {
+      const data = await apiGet('getPublicData');
+      if (data && data.success) {
+        if (data.config) Object.assign(cfg.ceremony, data.config);
+        if (Array.isArray(data.slots)) cfg.slots = data.slots;
+        if (Array.isArray(data.wishes)) state.wishes = data.wishes;
+        if (data.stats) { $('#visitCount').textContent = data.stats.visits; $('#onlineCount').textContent = data.stats.online; }
+      }
+    } catch (e) { console.warn('Chưa đồng bộ được dữ liệu trực tuyến, dùng dữ liệu cục bộ.', e.message); }
+    sync.classList.add('hidden');
+    renderCeremony(); renderSlots(); renderWishes(); renderTicker(); renderInvitation();
+  }
+
+  /* ---------- Mở đầu và đồng hồ đếm ngược ---------- */
+  function renderHero() {
+    $('#heroQuote').textContent = D.quotes.heroQuote;
+    $('#heroQuoteSource').textContent = D.quotes.heroQuoteSource;
+    $('#closingTitle').textContent = cfg.ceremony.closingMessage;
+    $('#closingQuote').textContent = D.quotes.endingQuote;
+    $('#closingSource').textContent = D.quotes.endingQuoteSource;
+    $('#footerMotto').textContent = D.quotes.footerMotto;
+  }
+  function tickCountdown() {
+    const target = ceremonyStart();
+    const label = $('#countdownLabel'), boxes = $('#countdownBoxes'), closing = $('#closingBlock'), setup = $('#openSetupBtn');
+    if (!target) {
+      label.textContent = cfg.ceremony.dateText;
+      boxes.classList.add('hidden'); closing.classList.add('hidden');
+      setup.classList.remove('hidden');
+      return;
+    }
+    setup.classList.add('hidden');
+    const diff = target - Date.now();
+    if (diff <= 0) {
+      $('#countdownWrapper').classList.add('hidden');
+      closing.classList.remove('hidden');
+      return;
+    }
+    label.textContent = 'Thời gian đếm ngược đến khoảnh khắc lễ nghi';
+    boxes.classList.remove('hidden'); closing.classList.add('hidden');
+    const s = Math.floor(diff / 1000);
+    $('#cdDays').textContent = String(Math.floor(s / 86400)).padStart(2, '0');
+    $('#cdHours').textContent = String(Math.floor((s % 86400) / 3600)).padStart(2, '0');
+    $('#cdMinutes').textContent = String(Math.floor((s % 3600) / 60)).padStart(2, '0');
+    $('#cdSeconds').textContent = String(s % 60).padStart(2, '0');
+  }
+
+  /* ---------- Thư mời ---------- */
+  function renderGuestTabs() {
+    const wrap = $('#guestTabs');
+    wrap.innerHTML = GUEST_KEYS.map((k) => `<button type="button" class="guest-tab ${k === state.guest ? 'active' : ''}" data-guest="${k}" role="tab" aria-selected="${k === state.guest}">${esc(D.invitations[k].tabLabel)}</button>`).join('');
+    $$('.guest-tab', wrap).forEach((b) => b.addEventListener('click', () => { state.guest = b.dataset.guest; renderGuestTabs(); renderInvitation(); syncFormGuest(); }));
+  }
+  function renderInvitation() {
+    const inv = D.invitations[state.guest];
+    const ten = params.get('ten');
+    const sal = $('#invitationSalutation');
+    sal.textContent = ten ? `Trân trọng kính mời: ${ten}` : inv.salutation;
+    $('#invitationBody').innerHTML = inv.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('');
+    const c = cfg.ceremony;
+    $('#displayCeremonyDate').textContent = fmtDateVi(c.isoDate);
+    $('#displayCeremonyTime').textContent = c.isoDate ? `${c.timeText}` : 'Lịch chính thức sẽ được thông báo khi Nhà trường ấn định.';
+    $('#displayVenueName').textContent = c.venueName;
+    $('#displayVenueAddress').textContent = c.venueAddress;
+    $('#displayDressCode').textContent = c.dressCode;
+    $('#displayParking').textContent = c.parkingText;
+    $('#mapLink').href = c.mapUrl;
+    $('#transitContent').innerHTML = D.transit.map((t) => `<p><strong>${esc(t.label)}:</strong> ${esc(t.text)}</p>`).join('');
+    const box = $('#coordinatorBox');
+    if (c.coordinatorName) {
+      box.classList.remove('hidden');
+      $('#coordinatorName').textContent = c.coordinatorName;
+      const acts = $('#coordinatorActions'); acts.innerHTML = '';
+      if (c.coordinatorPhone) {
+        acts.insertAdjacentHTML('beforeend', `<a class="btn btn-gold btn-sm" href="tel:${esc(c.coordinatorPhone.replace(/\s/g, ''))}">Gọi cho người đón tiếp</a>`);
+        acts.insertAdjacentHTML('beforeend', `<a class="btn btn-navy btn-sm" target="_blank" rel="noopener noreferrer" href="https://zalo.me/${esc(c.coordinatorPhone.replace(/\s/g, ''))}">Nhắn tin Zalo cho người đón tiếp</a>`);
+      }
+    } else box.classList.add('hidden');
+  }
+  function buildICS() {
+    const start = ceremonyStart();
+    if (!start) return null;
+    const end = new Date(`${cfg.ceremony.isoDate}T${cfg.ceremony.endTime || '11:30'}:00+07:00`);
+    const stamp = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
+    const t = (s) => String(s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n');
+    const lines = [
+      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Thiep Tot Nghiep Tran Thai Chau//VI', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+      'BEGIN:VEVENT', `UID:le-tot-nghiep-ttc-${cfg.ceremony.isoDate}@thiep-tot-nghiep`, `DTSTAMP:${stamp(new Date())}`,
+      `DTSTART:${stamp(start)}`, `DTEND:${stamp(end)}`, `SUMMARY:${t('Lễ Tốt nghiệp của Trần Thái Châu')}`,
+      `LOCATION:${t(cfg.ceremony.venueName + ', ' + cfg.ceremony.venueAddress)}`,
+      `DESCRIPTION:${t('Đón khách và chụp ảnh kỷ niệm từ ' + cfg.ceremony.startTime + '. Gửi xe tại Hầm xe Trung tâm.')}`,
+      'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${t('Lễ Tốt nghiệp bắt đầu sau 60 phút')}`, 'TRIGGER:-PT60M', 'END:VALARM',
+      'END:VEVENT', 'END:VCALENDAR'
+    ];
+    return lines.join('\r\n');
+  }
+  function downloadBlob(blob, name) {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href = url; a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 4000);
+  }
+  function openArrived() {
+    const c = cfg.ceremony;
+    $('#arrivedSteps').innerHTML = D.arrivalSteps.map((s) => `<li>${esc(s)}</li>`).join('');
+    const contacts = [];
+    if (c.coordinatorName && c.coordinatorPhone) {
+      contacts.push(`<a class="btn btn-gold" href="tel:${esc(c.coordinatorPhone.replace(/\s/g, ''))}">Gọi cho người đón tiếp</a>`);
+    }
+    contacts.push(`<a class="btn btn-navy" href="tel:${D.profile.phone}">Gọi trực tiếp cho Trần Thái Châu</a>`);
+    contacts.push(`<a class="btn btn-outline-navy" target="_blank" rel="noopener noreferrer" href="${D.profile.zaloUrl}">Nhắn tin Zalo</a>`);
+    if (D.profile.messengerUrl) contacts.push(`<a class="btn btn-outline-navy" target="_blank" rel="noopener noreferrer" href="${esc(D.profile.messengerUrl)}">Nhắn tin Messenger</a>`);
+    $('#arrivedContacts').innerHTML = contacts.join('');
+    openModal('arrivedModal');
+  }
+
+  /* ---------- Thành tựu ---------- */
+  function achYear(a) { const m = String(a.time).match(/(\d{4})\s*$/); return m ? m[1] : ''; }
+  function renderAchievementFilters() {
+    const years = [...new Set(cfg.achievements.map(achYear).filter(Boolean))].sort();
+    const cats = [...new Set(cfg.achievements.map((a) => a.category))];
+    const yearOpts = [['all', 'Tất cả năm học'], ...years.map((y) => [y, `Năm ${y}`])];
+    const catOpts = [['all', 'Tất cả lĩnh vực'], ...cats.map((c) => [c, c])];
+    $('#achYearSelect').innerHTML = yearOpts.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join('');
+    $('#achCategorySelect').innerHTML = catOpts.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join('');
+    $('#achYearSelect').value = state.achYear; $('#achCategorySelect').value = state.achCat;
+    const bar = $('#achFilterBar');
+    bar.innerHTML = yearOpts.map(([v, l]) => `<button type="button" class="filter-chip ${state.achYear === v ? 'active' : ''}" data-y="${esc(v)}">${esc(l)}</button>`).join('')
+      + catOpts.map(([v, l]) => `<button type="button" class="filter-chip ${state.achCat === v ? 'active' : ''}" data-c="${esc(v)}">${esc(l)}</button>`).join('');
+    $$('[data-y]', bar).forEach((b) => b.addEventListener('click', () => { state.achYear = b.dataset.y; state.achShowAll = true; renderAchievements(); renderAchievementFilters(); }));
+    $$('[data-c]', bar).forEach((b) => b.addEventListener('click', () => { state.achCat = b.dataset.c; state.achShowAll = true; renderAchievements(); renderAchievementFilters(); }));
+  }
+  function renderAchievements() {
+    const all = cfg.achievements;
+    const filtered = all.filter((a) => (state.achYear === 'all' || achYear(a) === state.achYear) && (state.achCat === 'all' || a.category === state.achCat));
+    const defaultView = state.achYear === 'all' && state.achCat === 'all' && !state.achShowAll;
+    const list = defaultView ? filtered.filter((a) => a.pinned) : filtered;
+    $('#achievementsGrid').innerHTML = list.map((a) => `
+      <article class="achievement-card reveal">
+        <div class="achievement-no">${String(a.no).padStart(2, '0')}</div>
+        <div class="achievement-time">${esc(a.time)}</div>
+        <h3 class="achievement-title">${esc(a.title)}</h3>
+        <p class="achievement-org">${esc(a.org)}</p>
+        ${a.pinned ? '<span class="achievement-badge">Tiêu biểu</span>' : ''}
+      </article>`).join('') || '<p class="muted text-center">Chưa có thành tựu phù hợp với bộ lọc này.</p>';
+    const btn = $('#toggleAchBtn');
+    btn.textContent = state.achShowAll ? 'Thu gọn về thành tựu tiêu biểu' : `Xem toàn bộ ${all.length} thành tựu`;
+    btn.classList.toggle('hidden', state.achYear !== 'all' || state.achCat !== 'all');
+    initReveal();
+  }
+
+  /* ---------- Nghiên cứu ---------- */
+  function renderResearch() {
+    $('#researchGrid').innerHTML = cfg.researchWorks.map((w) => `
+      <article class="research-card reveal">
+        <span class="research-tag">${esc(w.tag)}</span>
+        <h3 class="research-title">${esc(w.title)}</h3>
+        <p class="research-venue">${esc(w.venue)}</p>
+        <p class="research-summary">${esc(w.summary)}</p>
+      </article>`).join('');
+  }
+
+  /* ---------- Hành trình bốn năm ---------- */
+  function renderTimelineFilters() {
+    const years = [['all', 'Tất cả năm học'], ...cfg.timeline.map((t) => [t.chapter, `${t.chapter} (${t.range})`])];
+    $('#timelineYearChips').innerHTML = years.map(([v, l]) => `<button type="button" class="filter-chip ${state.tlYear === v ? 'active' : ''}" data-y="${esc(v)}">${esc(l)}</button>`).join('');
+    $$('[data-y]', $('#timelineYearChips')).forEach((b) => b.addEventListener('click', () => { state.tlYear = b.dataset.y; renderTimelineFilters(); renderTimeline(); }));
+    const topics = [['all', 'Tất cả trải nghiệm'], ...cfg.topics.map((t) => [t, t])];
+    $('#timelineTopicSelect').innerHTML = topics.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join('');
+    $('#timelineTopicSelect').value = state.tlTopic;
+    $('#timelineTopicSelect').onchange = (e) => { state.tlTopic = e.target.value; renderTimeline(); };
+  }
+  function renderTimeline() {
+    const html = cfg.timeline
+      .filter((t) => state.tlYear === 'all' || t.chapter === state.tlYear)
+      .map((t) => {
+        const ms = (t.milestones || []).filter((m) => state.tlTopic === 'all' || m.topic === state.tlTopic);
+        const body = ms.length
+          ? ms.map((m) => renderMilestone(m)).join('')
+          : `<div class="empty-year">Những kỷ niệm của chặng đường này đang được lưu giữ và sẽ sớm được cập nhật.</div>`;
+        return `<section class="chapter"><div class="chapter-head"><h3 class="chapter-title">${esc(t.chapter)}</h3><span class="chapter-range">${esc(t.range)}</span></div>${body}</section>`;
+      }).join('');
+    $('#timelineContainer').innerHTML = html;
+    bindMilestoneMedia();
+    initReveal();
+  }
+  function renderMilestone(m) {
+    const imgs = (m.images || []).map((src, i) => `<img src="${esc(src)}" alt="${esc(m.title)}, ảnh ${i + 1}" loading="lazy" data-ms-img="${esc(m.title)}" data-idx="${i}" />`).join('');
+    const video = m.video ? `<video controls playsinline preload="metadata" class="ms-media" src="${esc(m.video)}"></video>` : '';
+    const audio = m.audio ? `<audio controls preload="none" class="ms-media" src="${esc(m.audio)}"></audio>` : '';
+    const media = imgs || video || audio ? `<div class="milestone-media">${imgs}${video}${audio}</div>` : '';
+    return `<article class="milestone reveal" data-ms="${esc(m.title)}">
+      <span class="milestone-topic">${esc(m.topic)}</span>
+      <h4 class="milestone-title">${esc(m.title)}</h4>
+      <p class="milestone-meta">${esc(m.time)}${m.place ? ' • ' + esc(m.place) : ''}</p>
+      ${m.story ? `<p class="milestone-story">${esc(m.story)}</p>` : ''}
+      ${media}
+    </article>`;
+  }
+  function bindMilestoneMedia() {
+    $$('[data-ms-img]').forEach((img) => {
+      img.addEventListener('click', () => {
+        const title = img.dataset.msImg;
+        const ms = allMilestones().find((m) => m.title === title);
+        openLightbox((ms.images || []).map((src) => ({ src, caption: ms.title })), Number(img.dataset.idx));
+      });
+    });
+    $$('.ms-media').forEach((el) => el.addEventListener('play', () => pauseBackgroundFor(el)));
+  }
+  function allMilestones() { return cfg.timeline.flatMap((t) => t.milestones || []); }
+
+  /* ---------- Trình phát nhạc nền ---------- */
+  const bg = { audio: $('#bgAudio'), wasPlaying: false };
+  function pauseBackgroundFor(el) {
+    if (!bg.audio.paused) {
+      bg.wasPlaying = true;
+      bg.audio.pause();
+      toast('Nhạc nền đã tạm dừng để quý vị nghe phần kỷ niệm này.', 'Bật lại nhạc nền', () => { bg.audio.play().catch(() => {}); });
+    }
+  }
+  function initVinyl() {
+    const w = $('#vinylWidget');
+    bg.audio.volume = (cfg.profile.backgroundVolume || 35) / 100;
+    $('#volumeSlider').value = Math.round(bg.audio.volume * 100);
+    const setPlaying = () => {
+      const playing = !bg.audio.paused;
+      $('#vinylPlayBtn').textContent = playing ? 'Tạm dừng' : 'Phát nhạc';
+      $('#vinylDisc').classList.toggle('spinning', playing);
+    };
+    bg.audio.addEventListener('play', setPlaying);
+    bg.audio.addEventListener('pause', setPlaying);
+    bg.audio.addEventListener('timeupdate', () => {
+      const pct = bg.audio.duration ? (bg.audio.currentTime / bg.audio.duration) * 100 : 0;
+      let line = cfg.syncedLyrics[0];
+      cfg.syncedLyrics.forEach((l) => { if (pct >= l.atPercent) line = l; });
+      $('#lyricLine').textContent = line.text;
+    });
+    $('#vinylToggle').addEventListener('click', () => {
+      const collapsed = w.classList.toggle('collapsed');
+      $('#vinylToggle').setAttribute('aria-expanded', String(!collapsed));
+    });
+    $('#vinylPlayBtn').addEventListener('click', () => { bg.audio.paused ? bg.audio.play().catch(() => toast('Quý vị hãy chạm vào màn hình một lần để bật nhạc.')) : bg.audio.pause(); });
+    $('#vinylMuteBtn').addEventListener('click', () => { bg.audio.muted = !bg.audio.muted; $('#vinylMuteBtn').textContent = bg.audio.muted ? 'Bật tiếng' : 'Tắt tiếng'; });
+    $('#volumeSlider').addEventListener('input', (e) => { bg.audio.volume = e.target.value / 100; });
+  }
+  function initWelcome() {
+    const gate = $('#welcomeGate');
+    if (localStorage.getItem('ttc_welcome_seen') === '1') return;
+    gate.classList.remove('hidden');
+    const close = () => { localStorage.setItem('ttc_welcome_seen', '1'); gate.classList.add('hidden'); };
+    $('#welcomeOpenBtn').addEventListener('click', () => {
+      bg.audio.play().then(() => { $('#vinylWidget').classList.remove('collapsed'); }).catch(() => toast('Không phát được nhạc. Quý vị có thể bấm nút phát trên đĩa than.'));
+      close();
+    });
+    $('#welcomeSkipBtn').addEventListener('click', close);
+  }
+
+  /* ---------- Thư viện kỷ niệm ---------- */
+  function renderLibrary() {
+    const items = [];
+    allMilestones().forEach((m) => {
+      (m.images || []).forEach((src) => items.push({ type: 'images', src, label: m.title }));
+      if (m.video) items.push({ type: 'videos', src: m.video, label: m.title });
+      if (m.audio) items.push({ type: 'audio', src: m.audio, label: m.title });
+    });
+    const types = [['all', 'Tất cả', items.length], ['images', 'Hình ảnh', items.filter((i) => i.type === 'images').length], ['videos', 'Phim kỷ niệm', items.filter((i) => i.type === 'videos').length], ['audio', 'Âm thanh', items.filter((i) => i.type === 'audio').length]];
+    const visible = types.filter(([k, , n]) => k === 'all' || n > 0);
+    if (!visible.find(([k]) => k === state.libTab)) state.libTab = 'all';
+    $('#libraryTabs').innerHTML = visible.map(([k, l]) => `<button type="button" class="filter-chip ${state.libTab === k ? 'active' : ''}" data-t="${k}" role="tab">${esc(l)}</button>`).join('');
+    $$('[data-t]', $('#libraryTabs')).forEach((b) => b.addEventListener('click', () => { state.libTab = b.dataset.t; renderLibrary(); }));
+    const shown = items.filter((i) => state.libTab === 'all' || i.type === state.libTab);
+    const grid = $('#libraryGrid');
+    if (!items.length) { grid.innerHTML = '<p class="empty-year">Thư viện sẽ được cập nhật khi có hình ảnh, phim và bản ghi âm kỷ niệm.</p>'; return; }
+    grid.innerHTML = shown.map((i, idx) => {
+      if (i.type === 'images') return `<button type="button" class="library-item" data-lib="${idx}"><img src="${esc(i.src)}" alt="${esc(i.label)}" loading="lazy" /><span class="library-item-label">${esc(i.label)}</span></button>`;
+      if (i.type === 'videos') return `<div class="library-item"><video controls playsinline preload="metadata" src="${esc(i.src)}"></video><span class="library-item-label">${esc(i.label)}</span></div>`;
+      return `<div class="library-item audio-item"><audio controls preload="none" src="${esc(i.src)}"></audio><span class="library-item-label">${esc(i.label)}</span></div>`;
+    }).join('');
+    const imgs = shown.filter((i) => i.type === 'images');
+    $$('[data-lib]', grid).forEach((b) => b.addEventListener('click', () => {
+      const idx = imgs.indexOf(shown[Number(b.dataset.lib)]);
+      openLightbox(imgs.map((i) => ({ src: i.src, caption: i.label })), idx);
+    }));
+    $$('video, audio', grid).forEach((el) => el.addEventListener('play', () => pauseBackgroundFor(el)));
+  }
+
+  /* ---------- Tri ân ---------- */
+  function renderGratitude() {
+    $('#gratitudeGrid').innerHTML = cfg.gratitudeGroups.map((g) => `
+      <article class="gratitude-card reveal">
+        ${g.imageUrl ? `<img src="${esc(g.imageUrl)}" alt="${esc(g.title)}" loading="lazy" />` : ''}
+        <div class="gratitude-body">
+          <h3 class="gratitude-title">${esc(g.title)}</h3>
+          <p class="gratitude-message">${esc(g.message)}</p>
+        </div>
+      </article>`).join('');
+    initReveal();
+  }
+
+  /* ---------- Lightbox: vuốt ngang để chuyển ảnh ---------- */
+  function openLightbox(items, index) {
+    if (!items.length) return;
+    state.lightbox = { items, index: Math.max(0, index || 0) };
+    showLightbox(); openModal('lightboxModal');
+  }
+  function showLightbox() {
+    const { items, index } = state.lightbox;
+    const it = items[index];
+    $('#lightboxImg').src = it.src; $('#lightboxImg').alt = it.caption || 'Ảnh kỷ niệm';
+    $('#lightboxCaption').textContent = it.caption || '';
+    $('#lightboxCounter').textContent = `Ảnh ${String(index + 1).padStart(2, '0')} / ${String(items.length).padStart(2, '0')}`;
+    $('#lightboxDownload').href = it.src;
+    $('#lightboxDownload').setAttribute('download', (it.caption || 'ky-niem').replace(/\s+/g, '-').toLowerCase() + '-' + (index + 1) + '.jpg');
+  }
+  function stepLightbox(d) {
+    const n = state.lightbox.items.length; if (n < 2) return;
+    state.lightbox.index = (state.lightbox.index + d + n) % n; showLightbox();
+  }
+  function initLightbox() {
+    let sx = null;
+    const stage = $('#lightboxStage');
+    stage.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; }, { passive: true });
+    stage.addEventListener('touchend', (e) => {
+      if (sx == null) return;
+      const dx = e.changedTouches[0].clientX - sx; sx = null;
+      if (Math.abs(dx) > 40) stepLightbox(dx < 0 ? 1 : -1);
+    });
+    document.addEventListener('keydown', (e) => {
+      if ($('#lightboxModal').classList.contains('hidden')) return;
+      if (e.key === 'ArrowRight') stepLightbox(1);
+      if (e.key === 'ArrowLeft') stepLightbox(-1);
+    });
+  }
+
+  /* ---------- Biểu mẫu xác nhận tham dự ---------- */
+  function syncFormGuest() {
+    const rel = { giadinh: 'Gia đình và Người thân', thayco: 'Quý Thầy Cô', banbe: 'Bạn bè và Người quen' }[state.guest];
+    if (rel && RELATIONS.includes(rel)) $('#guestRelation').value = rel;
+  }
+  function renderRelationOptions() {
+    $('#guestRelation').innerHTML = RELATIONS.map((r) => `<option value="${esc(r)}">${esc(r)}</option>`).join('');
+  }
+  function renderSlots() {
+    $('#guestSlot').innerHTML = `<option value="">-- Chọn khung giờ --</option>` + cfg.slots.map((s) =>
+      `<option value="${esc(s.label)}" ${s.full ? 'disabled' : ''}>${esc(s.label)}${s.full ? ' (Đã đầy lịch)' : ''}</option>`).join('');
+  }
+  function renderPresets() {
+    const wrap = $('#presetChips');
+    wrap.innerHTML = [['giadinh', 'Mẫu chúc từ Gia đình'], ['thayco', 'Mẫu chúc từ Quý Thầy Cô'], ['banbe', 'Mẫu chúc từ Bạn bè']]
+      .map(([k, l]) => `<button type="button" class="chip-btn" data-preset="${k}">${l}</button>`).join('');
+    $$('[data-preset]', wrap).forEach((b) => b.addEventListener('click', () => {
+      const t = $('#guestWish'); t.value = D.invitations[b.dataset.preset].wishPreset; updateWishCounter();
+    }));
+  }
+  function updateWishCounter() { const n = $('#guestWish').value.length; $('#wishCounter').textContent = `${n} / 500 ký tự`; }
+  function initRsvp() {
+    renderRelationOptions(); renderSlots(); renderPresets(); syncFormGuest();
+    const ten = params.get('ten'); if (ten) $('#guestName').value = ten;
+    const att = $('#guestAttendance');
+    const applyAttendance = () => {
+      const remote = att.value === 'tu-xa';
+      $('#slotGroup').classList.toggle('hidden', remote);
+      $('#countGroup').classList.toggle('hidden', remote);
+      $('#guestSlot').required = !remote;
+    };
+    att.addEventListener('change', applyAttendance); applyAttendance();
+    $('#guestWish').addEventListener('input', updateWishCounter);
+    const form = $('#rsvpForm');
+    form.addEventListener('submit', (e) => { e.preventDefault(); submitRsvp(); });
+    updateCooldown();
+  }
+  function cooldownLeft(key) {
+    const last = Number(localStorage.getItem(key) || 0);
+    return Math.max(0, 30 - Math.floor((Date.now() - last) / 1000));
+  }
+  function updateCooldown() {
+    const btn = $('#submitRsvpBtn');
+    const left = cooldownLeft('ttc_last_rsvp');
+    if (left > 0) {
+      btn.disabled = true; btn.textContent = `Đã gửi thành công (Có thể gửi lại sau ${left} giây)`;
+      clearTimeout(updateCooldown._h); updateCooldown._h = setTimeout(updateCooldown, 1000);
+    } else if (!btn.dataset.busy) { btn.disabled = false; btn.textContent = 'Gửi xác nhận và lưu bút'; }
+  }
+  function setErr(id, msg) { $(id).textContent = msg || ''; }
+  function validateRsvp() {
+    let ok = true;
+    const name = $('#guestName').value.trim();
+    setErr('#guestNameError', name.length < 2 ? 'Quý vị vui lòng nhập họ và tên.' : '');
+    if (name.length < 2) ok = false;
+    const phone = $('#guestPhone').value.replace(/[\s.-]/g, '');
+    const phoneOk = /^(0|\+84)\d{9}$/.test(phone);
+    setErr('#guestPhoneError', phoneOk ? '' : 'Số điện thoại chưa đúng, ví dụ 0912345678.');
+    if (!phoneOk) ok = false;
+    const wish = $('#guestWish').value.trim();
+    setErr('#guestWishError', wish.length < 5 ? 'Quý vị vui lòng viết lời chúc ngắn gọn.' : '');
+    if (wish.length < 5) ok = false;
+    const remote = $('#guestAttendance').value === 'tu-xa';
+    if (!remote && !$('#guestSlot').value) { toast('Quý vị vui lòng chọn khung giờ hẹn chụp ảnh.'); ok = false; }
+    return ok;
+  }
+  async function submitRsvp() {
+    if (cooldownLeft('ttc_last_rsvp') > 0) return;
+    if (!validateRsvp()) return;
+    const btn = $('#submitRsvpBtn');
+    const remote = $('#guestAttendance').value === 'tu-xa';
+    const entry = {
+      id: 'g-' + Date.now().toString(36),
+      timestamp: new Date().toLocaleString('vi-VN'),
+      name: sanitizeText($('#guestName').value.trim()),
+      phone: $('#guestPhone').value.replace(/[\s.-]/g, ''),
+      relation: $('#guestRelation').value,
+      slot: remote ? 'Gửi lời chúc từ xa' : $('#guestSlot').value,
+      count: remote ? 1 : Math.max(1, Math.min(30, parseInt($('#guestCount').value, 10) || 1)),
+      isRemote: remote,
+      wish: sanitizeText($('#guestWish').value.trim())
+    };
+    btn.dataset.busy = '1'; btn.disabled = true; btn.textContent = 'Đang gửi...';
+    let saved = true;
+    try {
+      const r = await apiPost({ action: 'submitRsvp', entry, autoApprove: cfg.ceremony.autoApproveWishes });
+      if (!r || !r.success) throw new Error('SERVER');
+    } catch (e) {
+      saved = false;
+      if (e.message !== 'NO_URL') toast('Chưa gửi được lên máy chủ. Thông tin vẫn được tạo thẻ để quý vị lưu lại.');
+    }
+    delete btn.dataset.busy;
+    localStorage.setItem('ttc_last_rsvp', String(Date.now()));
+    $('#rsvpMessage').textContent = saved ? '' : 'Thông tin chưa được lưu trực tuyến. Quý vị vui lòng gọi trực tiếp để xác nhận.';
+    updateCooldown();
+    showSuccess(entry);
+    if (saved && cfg.ceremony.autoApproveWishes) { state.wishes.unshift({ id: entry.id, name: entry.name, relation: entry.relation, slot: entry.slot, isRemote: entry.isRemote, wish: entry.wish, hearts: 1, pinned: false, reply: '' }); renderWishes(); }
+  }
+  function showSuccess(e) {
+    $('#rsvpSuccess').classList.remove('hidden');
+    $('#successSummary').textContent = e.isRemote
+      ? `Lời chúc của ${e.name} đã được ghi nhận.`
+      : `${e.name}, ${e.count} người tham dự, khung giờ ${e.slot}.`;
+    drawCard(e).then((url) => {
+      $('#cardPreviewImg').src = url;
+      $('#downloadCardBtn').href = url;
+    });
+    $('#rsvpSuccess').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+  async function drawCard(e) {
+    if (document.fonts && document.fonts.ready) await document.fonts.ready;
+    const W = 800, H = 1000;
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+    const g = cv.getContext('2d');
+    const bgGrad = g.createLinearGradient(0, 0, 0, H); bgGrad.addColorStop(0, '#0F172A'); bgGrad.addColorStop(1, '#1E293B');
+    g.fillStyle = bgGrad; g.fillRect(0, 0, W, H);
+    g.strokeStyle = '#D4AF37'; g.lineWidth = 6; g.strokeRect(30, 30, W - 60, H - 60);
+    g.lineWidth = 2; g.strokeRect(50, 50, W - 100, H - 100);
+    g.fillStyle = '#D4AF37'; g.textAlign = 'center';
+    g.font = '600 26px "Plus Jakarta Sans", Arial, sans-serif'; g.fillText('LỊCH HẸN CHỤP ẢNH KỶ NIỆM', W / 2, 120);
+    g.font = '700 64px "Cormorant Garamond", "Times New Roman", serif'; g.fillStyle = '#F8E9B0'; g.fillText('Lễ Tốt nghiệp', W / 2, 200);
+    g.fillStyle = '#FFFFFF'; g.font = '500 44px "Cormorant Garamond", "Times New Roman", serif';
+    g.fillText('Trần Thái Châu', W / 2, 262);
+    g.strokeStyle = '#D4AF37'; g.beginPath(); g.moveTo(200, 300); g.lineTo(600, 300); g.stroke();
+    g.fillStyle = '#FFFFFF'; g.font = '400 32px "Plus Jakarta Sans", Arial, sans-serif';
+    g.fillText('Khách mời', W / 2, 360);
+    g.font = '700 46px "Plus Jakarta Sans", Arial, sans-serif'; g.fillStyle = '#F8E9B0';
+    wrapText(g, e.name, W / 2, 420, 660, 56);
+    const rows = e.isRemote ? [['Hình thức', 'Gửi lời chúc từ xa']] : [['Khung giờ chụp ảnh', e.slot], ['Số người tham dự', String(e.count)]];
+    rows.push(['Địa điểm', 'Hội trường E4, Tầng 4, Tòa nhà E']);
+    let y = 540;
+    rows.forEach(([k, v]) => {
+      g.fillStyle = '#D4AF37'; g.font = '600 24px "Plus Jakarta Sans", Arial, sans-serif'; g.fillText(k.toUpperCase(), W / 2, y);
+      g.fillStyle = '#FFFFFF'; g.font = '500 34px "Plus Jakarta Sans", Arial, sans-serif';
+      y = wrapText(g, v, W / 2, y + 46, 660, 44) + 36;
+    });
+    g.fillStyle = '#D4AF37'; g.font = 'italic 500 32px "Cormorant Garamond", "Times New Roman", serif';
+    wrapText(g, D.quotes.cardFooter, W / 2, H - 170, 620, 42);
+    g.fillStyle = 'rgba(255,255,255,0.8)'; g.font = '400 24px "Plus Jakarta Sans", Arial, sans-serif';
+    g.fillText('Số điện thoại liên hệ: ' + D.profile.phone, W / 2, H - 100);
+    return cv.toDataURL('image/png');
+  }
+  function wrapText(g, text, x, y, maxW, lh) {
+    const words = String(text).split(' '); let line = ''; let yy = y;
+    for (const w of words) {
+      const test = line ? line + ' ' + w : w;
+      if (g.measureText(test).width > maxW && line) { g.fillText(line, x, yy); line = w; yy += lh; }
+      else line = test;
+    }
+    if (line) g.fillText(line, x, yy);
+    return yy;
+  }
+
+  /* ---------- Lưu bút ---------- */
+  function relationGroup(rel) {
+    const r = norm(rel);
+    if (r.includes('gia dinh')) return 'gia-dinh';
+    if (r.includes('thay co')) return 'thay-co';
+    return 'ban-be';
+  }
+  function renderWishes() {
+    const approved = state.wishes.filter((w) => !w.status || norm(w.status) === 'duyet');
+    $('#wishCountBadge').textContent = `${approved.length} lời chúc`;
+    const filterDefs = [['all', 'Tất cả lời chúc'], ['gia-dinh', 'Gia đình'], ['thay-co', 'Quý Thầy Cô'], ['ban-be', 'Bạn bè và Đồng đội'], ['tim', 'Nhiều tim nhất']];
+    $('#wishFilterBar').innerHTML = filterDefs.map(([k, l]) => `<button type="button" class="filter-chip ${state.wishFilter === k ? 'active' : ''}" data-wf="${k}">${l}</button>`).join('');
+    $$('[data-wf]', $('#wishFilterBar')).forEach((b) => b.addEventListener('click', () => { state.wishFilter = b.dataset.wf; renderWishes(); }));
+    let list = approved.slice();
+    if (state.wishFilter === 'tim') list.sort((a, b) => (b.hearts || 0) - (a.hearts || 0));
+    else if (state.wishFilter !== 'all') list = list.filter((w) => relationGroup(w.relation) === state.wishFilter);
+    list.sort((a, b) => (b.pinned === true) - (a.pinned === true));
+    const hearted = JSON.parse(localStorage.getItem('ttc_hearted') || '[]');
+    const wall = $('#guestbookList');
+    if (!list.length) {
+      wall.innerHTML = `<div class="empty-wall"><p><strong>Bức tường đang chờ những dòng lưu bút đầu tiên.</strong></p><p>Quý vị hãy gửi lời chúc mừng đến Tân Cử nhân Trần Thái Châu ngay trong biểu mẫu bên cạnh.</p></div>`;
+      return;
+    }
+    wall.innerHTML = list.map((w) => `
+      <article class="wish-card reveal">
+        <div><span class="wish-author">${esc(w.name)}</span><span class="wish-relation">${esc(w.relation)}</span></div>
+        <p class="wish-text">${esc(w.wish)}</p>
+        ${w.reply ? `<div class="wish-reply"><strong>Lời cảm ơn từ Trần Thái Châu</strong>${esc(w.reply)}</div>` : ''}
+        <div class="wish-actions">
+          <span class="muted" style="font-size:.82rem">${w.pinned ? 'Ghim đầu tường' : ''}</span>
+          <button type="button" class="heart-btn" data-heart="${esc(w.id)}" ${hearted.includes(w.id) ? 'disabled' : ''}>♥ ${w.hearts || 0}</button>
+        </div>
+      </article>`).join('');
+    $$('[data-heart]', wall).forEach((b) => b.addEventListener('click', () => heartWish(b.dataset.heart)));
+    initReveal();
+  }
+  async function heartWish(id) {
+    const hearted = JSON.parse(localStorage.getItem('ttc_hearted') || '[]');
+    if (hearted.includes(id)) return;
+    hearted.push(id); localStorage.setItem('ttc_hearted', JSON.stringify(hearted));
+    const w = state.wishes.find((x) => x.id === id); if (w) w.hearts = (w.hearts || 0) + 1;
+    renderWishes();
+    apiPost({ action: 'incrementHeart', wishId: id }).catch(() => {});
+  }
+
+  /* ---------- Góp ý ---------- */
+  function initFeedback() {
+    $('#feedbackForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const left = cooldownLeft('ttc_last_feedback');
+      if (left > 0) { $('#feedbackMessage').textContent = `Quý vị vui lòng đợi ${left} giây trước khi gửi tiếp.`; return; }
+      const content = $('#feedbackInput').value.trim();
+      if (content.length < 3) { $('#feedbackMessage').textContent = 'Nội dung góp ý còn quá ngắn.'; return; }
+      localStorage.setItem('ttc_last_feedback', String(Date.now()));
+      $('#feedbackMessage').textContent = 'Đã ghi nhận góp ý. Xin cảm ơn quý vị.';
+      $('#feedbackInput').value = '';
+      try { await apiPost({ action: 'submitFeedback', feedback: { timestamp: new Date().toLocaleString('vi-VN'), device: deviceLabel(), content } }); } catch (err) { /* không có máy chủ thì bỏ qua */ }
+    });
+  }
+
+  /* ---------- Footer và liên kết mạng xã hội ---------- */
+  function renderSocial() {
+    const links = [];
+    if (D.profile.zaloUrl) links.push(`<a class="social-link" target="_blank" rel="noopener noreferrer" href="${esc(D.profile.zaloUrl)}">Zalo</a>`);
+    if (D.profile.messengerUrl) links.push(`<a class="social-link" target="_blank" rel="noopener noreferrer" href="${esc(D.profile.messengerUrl)}">Messenger</a>`);
+    if (D.profile.facebookUrl) links.push(`<a class="social-link" target="_blank" rel="noopener noreferrer" href="${esc(D.profile.facebookUrl)}">Facebook</a>`);
+    $('#footerSocial').innerHTML = links.join('');
+  }
+  function renderTicker() {
+    const t = cfg.ceremony.liveTicker;
+    $('#liveTickerBar').classList.toggle('hidden', !t);
+    $('#liveTickerText').textContent = t || '';
+  }
+
+  /* ---------- Thiết lập chung ---------- */
+  function initHeaderAndTools() {
+    const header = $('#topHeader');
+    let lastY = window.scrollY;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      header.classList.toggle('header-hidden', y > lastY && y > 220 && $('#mobileNavDrawer').classList.contains('hidden'));
+      lastY = y;
+      $('#backToTopBtn').classList.toggle('hidden', y < 600);
+    }, { passive: true });
+    $('#backToTopBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    const drawer = $('#mobileNavDrawer'), menuBtn = $('#mobileMenuBtn');
+    menuBtn.addEventListener('click', () => {
+      const open = drawer.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+    $$('#mobileNavDrawer a').forEach((a) => a.addEventListener('click', () => { drawer.classList.add('hidden'); menuBtn.setAttribute('aria-expanded', 'false'); }));
+    const fontBtn = $('#toggleFontSizeBtn');
+    const applyFont = (on) => {
+      document.documentElement.classList.toggle('large-text', on);
+      fontBtn.setAttribute('aria-pressed', String(on));
+      fontBtn.textContent = on ? 'Đang bật cỡ chữ lớn' : 'Cỡ chữ lớn';
+      localStorage.setItem('ttc_large_text', on ? '1' : '0');
+    };
+    applyFont(localStorage.getItem('ttc_large_text') === '1');
+    fontBtn.addEventListener('click', () => applyFont(!document.documentElement.classList.contains('large-text')));
+    $('#openInviteQuickBtn').addEventListener('click', () => { document.getElementById('thu-moi').scrollIntoView({ behavior: 'smooth' }); });
+    $('#arrivedAtSchoolBtn').addEventListener('click', openArrived);
+    $('#copyAddressBtn').addEventListener('click', () => copyText(cfg.ceremony.venueAddress, 'Đã sao chép địa chỉ.'));
+    $('#copyPhoneBtn').addEventListener('click', () => copyText(D.profile.phone, 'Đã sao chép số điện thoại.'));
+    $('#shareBtn').addEventListener('click', () => shareSite('Thư mời Dự lễ Tốt nghiệp và Lời chúc'));
+    $('#shareCardBtn').addEventListener('click', () => shareSite('Thư mời Dự lễ Tốt nghiệp và Lời chúc'));
+    $('#calendarBtn').addEventListener('click', () => {
+      const ics = buildICS();
+      if (!ics) { toast('Lịch chính thức đang được cập nhật. Quý vị vui lòng quay lại sau.'); return; }
+      downloadBlob(new Blob([ics], { type: 'text/calendar;charset=utf-8' }), 'lich-le-tot-nghiep.ics');
+    });
+    $('#openSetupBtn').addEventListener('click', openAdminLogin);
+    $('#invitationMap').addEventListener('click', () => openLightbox([{ src: cfg.ceremony.mapImageUrl, caption: 'Sơ đồ Hội trường E4' }], 0));
+    $('#arrivedMap').addEventListener('click', () => openLightbox([{ src: cfg.ceremony.mapImageUrl, caption: 'Sơ đồ Hội trường E4' }], 0));
+    $$('[data-close]').forEach((b) => b.addEventListener('click', () => closeModal(b.dataset.close)));
+    $$('.modal-overlay').forEach((m) => m.addEventListener('click', (e) => { if (e.target === m) closeModal(m.id); }));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') $$('.modal-overlay').forEach((m) => closeModal(m.id)); });
+    $('#adminTrigger').addEventListener('click', openAdminLogin);
+    initLightbox();
+  }
+  function initReveal() {
+    if (!('IntersectionObserver' in window)) return;
+    const io = initReveal._io || (initReveal._io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in-view'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 }));
+    $$('.reveal:not(.in-view)').forEach((el) => io.observe(el));
+  }
+
+  /* ---------- Quản trị ---------- */
+  function openAdminLogin() {
+    const tok = JSON.parse(localStorage.getItem('ttc_admin') || 'null');
+    if (tok && tok.exp > Date.now()) { loadAdminPanel(tok.pw); return; }
+    $('#adminLoginError').textContent = '';
+    $('#adminPasswordInput').value = '';
+    openModal('adminLoginModal');
+  }
+  async function adminLogin(pw) {
+    const r = await apiPost({ action: 'adminLogin', password: pw });
+    if (!r || !r.success) throw new Error('INVALID');
+    localStorage.setItem('ttc_admin', JSON.stringify({ pw, exp: Date.now() + 24 * 3600 * 1000 }));
+    return r.adminData;
+  }
+  function initAdminLogin() {
+    $('#adminLoginForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const pw = $('#adminPasswordInput').value;
+      if (!cfg.appsScriptUrl) { $('#adminLoginError').textContent = 'Chưa kết nối máy chủ. Vui lòng dán địa chỉ Ứng dụng Web vào tệp data.js.'; return; }
+      $('#adminLoginError').textContent = 'Đang xác thực...';
+      try {
+        const data = await adminLogin(pw);
+        closeModal('adminLoginModal');
+        renderAdminPanel(data, pw);
+        openModal('adminPanel');
+      } catch (err) {
+        $('#adminLoginError').textContent = 'Mã quản trị chưa đúng hoặc không kết nối được máy chủ.';
+      }
+    });
+    $('#adminLogoutBtn').addEventListener('click', () => { localStorage.removeItem('ttc_admin'); closeModal('adminPanel'); toast('Đã đăng xuất quản trị.'); });
+  }
+  async function loadAdminPanel(pw) {
+    try { const data = await adminLogin(pw); renderAdminPanel(data, pw); openModal('adminPanel'); }
+    catch (e) { localStorage.removeItem('ttc_admin'); openModal('adminLoginModal'); }
+  }
+  function renderAdminPanel(data, pw) {
+    const guests = data.guests || [], wishes = data.wishes || [];
+    const direct = guests.filter((g) => !g.isRemote);
+    const remote = guests.filter((g) => g.isRemote);
+    const directPeople = direct.reduce((s, g) => s + (g.count || 1), 0);
+    const pending = wishes.filter((w) => norm(w.status) === 'cho duyet').length;
+    const slotCounts = {};
+    direct.forEach((g) => { slotCounts[g.slot] = (slotCounts[g.slot] || 0) + (g.count || 1); });
+    const c = cfg.ceremony;
+    const body = $('#adminBody');
+    body.innerHTML = `
+      <section class="admin-section">
+        <h4>Thống kê nhanh</h4>
+        <div class="admin-stats">
+          <div class="stat-card"><strong>${guests.length}</strong><span>Lượt phản hồi</span></div>
+          <div class="stat-card"><strong>${directPeople}</strong><span>Người tham dự trực tiếp</span></div>
+          <div class="stat-card"><strong>${remote.length}</strong><span>Lời chúc gửi từ xa</span></div>
+          <div class="stat-card"><strong>${pending}</strong><span>Lưu bút chờ duyệt</span></div>
+        </div>
+        <p class="field-hint">Theo khung giờ: ${Object.keys(slotCounts).length ? Object.entries(slotCounts).map(([k, v]) => `${esc(k)}: ${v} người`).join(' • ') : 'Chưa có đăng ký.'}</p>
+      </section>
+      <section class="admin-section">
+        <h4>Thiết lập buổi lễ</h4>
+        <div class="admin-form-grid">
+          <label class="form-group">Ngày diễn ra lễ <input type="date" id="adIso" value="${esc(c.isoDate)}" /></label>
+          <label class="form-group">Giờ bắt đầu <input type="time" id="adStart" value="${esc(c.startTime)}" /></label>
+          <label class="form-group">Giờ kết thúc <input type="time" id="adEnd" value="${esc(c.endTime)}" /></label>
+          <label class="form-group">Tên người hỗ trợ đón tiếp <input type="text" id="adCoordName" value="${esc(c.coordinatorName)}" /></label>
+          <label class="form-group">Số điện thoại người hỗ trợ đón tiếp <input type="tel" id="adCoordPhone" value="${esc(c.coordinatorPhone)}" /></label>
+          <label class="form-group">Bảng tin trực tiếp ngày lễ <input type="text" id="adTicker" value="${esc(c.liveTicker)}" placeholder="Để trống để ẩn" /></label>
+        </div>
+        <label class="form-group"><span><input type="checkbox" id="adAuto" ${c.autoApproveWishes ? 'checked' : ''} /> Hiển thị lời chúc ngay, không cần duyệt</span></label>
+        <div><button type="button" id="adSaveCfg" class="btn btn-gold">Lưu thiết lập</button></div>
+      </section>
+      <section class="admin-section">
+        <h4>Duyệt lưu bút</h4>
+        <p class="field-hint">Bấm Duyệt để lời chúc hiển thị công khai, Từ chối để ẩn lời chúc. Dữ liệu vẫn được giữ trong bảng tính.</p>
+        <div id="adWishes" class="admin-body-list"></div>
+      </section>`;
+    const list = $('#adWishes');
+    list.innerHTML = wishes.length ? wishes.map((w) => `
+      <div class="admin-wish" data-id="${esc(w.id)}">
+        <div><strong>${esc(w.name)}</strong> • ${esc(w.relation)} • <em>${esc(w.status)}</em></div>
+        <p style="margin:0">${esc(w.wish)}</p>
+        <textarea rows="2" class="adReply" placeholder="Lời cảm ơn từ Trần Thái Châu (không bắt buộc)">${esc(w.reply)}</textarea>
+        <div class="admin-wish-actions">
+          <button type="button" class="btn btn-navy btn-sm" data-st="Duyệt">Duyệt hiển thị</button>
+          <button type="button" class="btn btn-outline-navy btn-sm" data-st="Từ chối">Từ chối</button>
+          <button type="button" class="btn btn-outline-navy btn-sm" data-st="Chờ duyệt">Đưa về chờ duyệt</button>
+          <button type="button" class="btn btn-gold btn-sm" data-save="1">Lưu lời cảm ơn</button>
+        </div>
+      </div>`).join('') : '<p class="muted">Chưa có lời chúc nào.</p>';
+    $$('[data-st], [data-save]', list).forEach((b) => b.addEventListener('click', async () => {
+      const card = b.closest('.admin-wish');
+      const w = wishes.find((x) => String(x.id) === card.dataset.id);
+      const status = b.dataset.st || w.status;
+      const reply = card.querySelector('.adReply').value;
+      try {
+        const r = await apiPost({ action: 'updateWishStatus', password: pw, wish: { id: w.id, status, pinned: !!w.pinned, reply } });
+        if (!r.success) throw new Error();
+        toast('Đã lưu. Trang web sẽ cập nhật ở lần tải tiếp theo.');
+        w.status = status; w.reply = reply;
+        card.querySelector('em').textContent = status;
+      } catch (e) { toast('Không lưu được. Quý vị kiểm tra kết nối và thử lại.'); }
+    }));
+    $('#adSaveCfg').addEventListener('click', async () => {
+      const config = {
+        isoDate: $('#adIso').value, startTime: $('#adStart').value, endTime: $('#adEnd').value,
+        coordinatorName: $('#adCoordName').value.trim(), coordinatorPhone: $('#adCoordPhone').value.trim(),
+        liveTicker: $('#adTicker').value.trim(), autoApproveWishes: $('#adAuto').checked
+      };
+      try {
+        const r = await apiPost({ action: 'saveConfig', password: pw, config: { ...cfg.ceremony, ...config }, slots: cfg.slots });
+        if (!r.success) throw new Error();
+        Object.assign(cfg.ceremony, config);
+        renderCeremony(); renderInvitation(); renderTicker();
+        toast('Đã lưu thiết lập buổi lễ.');
+      } catch (e) { toast('Không lưu được thiết lập. Quý vị kiểm tra kết nối và thử lại.'); }
+    });
+  }
+  function renderCeremony() { renderHero(); tickCountdown(); renderInvitation(); renderTicker(); }
+
+  /* ---------- Khởi chạy ---------- */
+  function init() {
+    renderGuestTabs();
+    renderHero();
+    renderInvitation();
+    renderAchievementFilters();
+    renderAchievements();
+    renderResearch();
+    renderTimelineFilters();
+    renderTimeline();
+    renderLibrary();
+    renderGratitude();
+    initRsvp();
+    renderWishes();
+    initFeedback();
+    renderSocial();
+    renderTicker();
+    initHeaderAndTools();
+    initVinyl();
+    initWelcome();
+    initAdminLogin();
+    initReveal();
+    $('#achYearSelect').addEventListener('change', (e) => { state.achYear = e.target.value; state.achShowAll = true; renderAchievements(); renderAchievementFilters(); });
+    $('#achCategorySelect').addEventListener('change', (e) => { state.achCat = e.target.value; state.achShowAll = true; renderAchievements(); renderAchievementFilters(); });
+    $('#toggleAchBtn').addEventListener('click', () => { state.achShowAll = !state.achShowAll; renderAchievements(); });
+    tickCountdown();
+    setInterval(tickCountdown, 1000);
+    setInterval(updateCooldown, 1000);
+    loadPublicData();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "TRẦN THÁI CHÂU - THƯ MỜI DỰ LỄ TỐT NGHIỆP VÀ LỜI CHÚC",
+  "short_name": "Thiệp Tốt Nghiệp",
+  "description": "Thiệp mời Lễ Tốt nghiệp và Kỷ yếu bốn năm của Tân Cử nhân Luật Kinh tế Trần Thái Châu - Trường Đại học Công nghiệp Thành phố Hồ Chí Minh.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1b34",
+  "theme_color": "#0f2342",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "media/images/avatar-tot-nghiep.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
